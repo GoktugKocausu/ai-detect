@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>AI Gorsel Inceleme Araci</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #0a0a0a; color: #fff; font-family: system-ui; padding: 20px; }
+  h1 { text-align: center; margin-bottom: 10px; font-size: 1.5rem; }
+  .stats { text-align: center; margin-bottom: 20px; color: #888; font-size: 0.9rem; }
+  .stats span { color: #2dd4bf; font-weight: bold; }
+  .controls { text-align: center; margin-bottom: 20px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .controls button { padding: 8px 20px; border: 1px solid #333; background: #1a1a1a; color: #fff; border-radius: 8px; cursor: pointer; font-size: 0.85rem; }
+  .controls button:hover { background: #2a2a2a; }
+  .controls button.active { border-color: #2dd4bf; color: #2dd4bf; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 8px; }
+  .card { position: relative; border-radius: 10px; overflow: hidden; cursor: pointer; border: 3px solid transparent; transition: all 0.15s; aspect-ratio: 1; }
+  .card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .card.rejected { opacity: 0.2; border-color: #ef4444; }
+  .card.rejected::after { content: 'X'; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 4rem; font-weight: 900; color: #ef4444; background: rgba(0,0,0,0.5); }
+  .card .label { position: absolute; bottom: 0; left: 0; right: 0; padding: 4px 8px; background: rgba(0,0,0,0.7); font-size: 0.7rem; color: #aaa; }
+  .export-area { margin-top: 20px; text-align: center; }
+  .export-area textarea { width: 100%; max-width: 600px; height: 100px; background: #1a1a1a; color: #2dd4bf; border: 1px solid #333; border-radius: 8px; padding: 10px; font-family: monospace; font-size: 0.8rem; }
+  .filter-info { text-align: center; margin: 10px 0; padding: 10px; background: #1a1a1a; border-radius: 8px; font-size: 0.85rem; }
+  .filter-info .keep { color: #22c55e; } .filter-info .remove { color: #ef4444; }
+</style>
+</head>
+<body>
+
+<h1>AI Gorsel Inceleme Araci</h1>
+<p class="stats">
+  Toplam: <span id="total">0</span> |
+  Kalacak: <span id="keepCount" style="color:#22c55e">0</span> |
+  Silinecek: <span id="rejectCount" style="color:#ef4444">0</span>
+</p>
+
+<div class="controls">
+  <button onclick="showAll()">Hepsini Goster</button>
+  <button onclick="showOnly('keep')">Kalacaklar</button>
+  <button onclick="showOnly('rejected')">Silinecekler</button>
+  <button onclick="selectAllVisible()" style="border-color:#ef4444;color:#ef4444">Gorunenleri Sil</button>
+  <button onclick="deselectAll()" style="border-color:#22c55e;color:#22c55e">Hepsini Geri Al</button>
+  <button onclick="exportList()" style="border-color:#2dd4bf;color:#2dd4bf">Silme Listesini Olustur</button>
+</div>
+
+<div class="filter-info">
+  Tiklayarak gorseli sil/geri al. Sonra "Silme Listesini Olustur"a bas ve terminalde calistir.
+</div>
+
+<div class="grid" id="grid"></div>
+
+<div class="export-area">
+  <textarea id="exportText" placeholder="Silme listesi burada gorunecek..." readonly></textarea>
+</div>
+
+<script>
+const START = 97; // ai_097'den baslayarak incele
+const grid = document.getElementById('grid');
+const rejected = new Set();
+
+// Gorsel sayisini bul
+async function detectImages() {
+  const images = [];
+  for (let i = START; i <= 500; i++) {
+    const filename = `ai_${String(i).padStart(3, '0')}.jpg`;
+    const path = `/images/ai/${filename}`;
+    images.push({ index: i, filename, path });
+  }
+  return images;
+}
+
+async function init() {
+  const images = await detectImages();
+  let loaded = 0;
+
+  for (const img of images) {
+    const card = document.createElement('div');
+    card.className = 'card';
+    card.dataset.index = img.index;
+    card.dataset.filename = img.filename;
+
+    const imgEl = document.createElement('img');
+    imgEl.loading = 'lazy';
+    imgEl.src = img.path;
+    imgEl.alt = img.filename;
+    imgEl.onerror = () => card.remove();
+    imgEl.onload = () => {
+      loaded++;
+      document.getElementById('total').textContent = loaded;
+      document.getElementById('keepCount').textContent = loaded - rejected.size;
+    };
+
+    const label = document.createElement('div');
+    label.className = 'label';
+    label.textContent = img.filename;
+
+    card.appendChild(imgEl);
+    card.appendChild(label);
+
+    card.addEventListener('click', () => {
+      const idx = img.index;
+      if (rejected.has(idx)) {
+        rejected.delete(idx);
+        card.classList.remove('rejected');
+      } else {
+        rejected.add(idx);
+        card.classList.add('rejected');
+      }
+      updateCounts();
+    });
+
+    grid.appendChild(card);
+  }
+}
+
+function updateCounts() {
+  const total = document.querySelectorAll('.card').length;
+  document.getElementById('total').textContent = total;
+  document.getElementById('keepCount').textContent = total - rejected.size;
+  document.getElementById('rejectCount').textContent = rejected.size;
+}
+
+function showAll() {
+  document.querySelectorAll('.card').forEach(c => c.style.display = '');
+}
+
+function showOnly(type) {
+  document.querySelectorAll('.card').forEach(c => {
+    if (type === 'rejected') {
+      c.style.display = rejected.has(Number(c.dataset.index)) ? '' : 'none';
+    } else {
+      c.style.display = rejected.has(Number(c.dataset.index)) ? 'none' : '';
+    }
+  });
+}
+
+function selectAllVisible() {
+  document.querySelectorAll('.card').forEach(c => {
+    if (c.style.display !== 'none') {
+      const idx = Number(c.dataset.index);
+      rejected.add(idx);
+      c.classList.add('rejected');
+    }
+  });
+  updateCounts();
+}
+
+function deselectAll() {
+  rejected.clear();
+  document.querySelectorAll('.card').forEach(c => c.classList.remove('rejected'));
+  updateCounts();
+}
+
+function exportList() {
+  if (rejected.size === 0) {
+    document.getElementById('exportText').value = '# Silinecek gorsel yok!';
+    return;
+  }
+  const files = [...rejected].sort((a,b) => a-b).map(i => `ai_${String(i).padStart(3,'0')}.jpg`);
+  const cmds = files.map(f => `rm "public/images/ai/${f}"`).join('\n');
+  const script = `# ${rejected.size} gorsel silinecek\ncd "${window.location.pathname.includes('ai-detect') ? '' : 'C:/Users/gokov/Desktop/projeler/ai-detect'}"\n${cmds}\necho "${rejected.size} gorsel silindi"`;
+  document.getElementById('exportText').value = script;
+}
+
+init();
+</script>
+</body>
+</html>

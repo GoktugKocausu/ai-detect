@@ -1,0 +1,3998 @@
+{
+  "ai": [
+    {
+      "id": 1,
+      "file": "ai_001.jpg",
+      "quality": 1,
+      "desc": "Shirtless man eating pizza next to an alligator at night",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 2,
+      "file": "ai_002.jpg",
+      "quality": 4,
+      "desc": "Bald man with red beard in overalls holding a hoe on farm",
+      "actuallyAI": true,
+      "explanation": "Cilt dokusu asiri puruzsuz, sakal-ten gecisi dogal degil, arka plan yumusak bokeh fazla mükemmel"
+    },
+    {
+      "id": 3,
+      "file": "ai_003.jpg",
+      "quality": 4,
+      "desc": "Older man with mustache laughing at a confetti celebration event",
+      "actuallyAI": true,
+      "explanation": "Konfeti parcalarinin bazi yerlerde havada asili kalmasi, gömlek dokusunda tekrar eden desenler"
+    },
+    {
+      "id": 4,
+      "file": "ai_004.jpg",
+      "quality": 4,
+      "desc": "Man in Scottish kilt walking on a highland trail with mountains",
+      "actuallyAI": true,
+      "explanation": "Kilt kumasinda tekrar eden desen hatasi, botlarin zemine temas noktasi belirsiz, eller orantisiz"
+    },
+    {
+      "id": 5,
+      "file": "ai_005.jpg",
+      "quality": 1,
+      "desc": "GTA-style artwork of Stanley Hudson from The Office with text overlay",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 6,
+      "file": "ai_006.jpg",
+      "quality": 2,
+      "desc": "Skeleton in suit sitting on throne covered in dollar bills and chains",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 7,
+      "file": "ai_007.jpg",
+      "quality": 4,
+      "desc": "Young man with green beanie and scarf in a crowded city protest",
+      "actuallyAI": true,
+      "explanation": "Arka plandaki insanlarin yuzleri erimis, kulaklar asimetrik, sag goz hafif kayik"
+    },
+    {
+      "id": 8,
+      "file": "ai_008.jpg",
+      "quality": 1,
+      "desc": "Political figure merged with blobfish - meme collage with source images",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 9,
+      "file": "ai_009.jpg",
+      "quality": 3,
+      "desc": "Stylized woman with blue hair holding vacuum cleaner in colorful living room",
+      "actuallyAI": true,
+      "explanation": "Vucüt orantilari abartili, bacaklar asiri uzun, elektrik supurgesi sapinin tutus noktasi belirsiz"
+    },
+    {
+      "id": 10,
+      "file": "ai_010.jpg",
+      "quality": 2,
+      "desc": "Muscular Stormtrooper bodybuilder with text overlay in sci-fi setting",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 11,
+      "file": "ai_011.jpg",
+      "quality": 1,
+      "desc": "Pope Francis as Mortal Kombat fighting game character select screen",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 12,
+      "file": "ai_012.jpg",
+      "quality": 2,
+      "desc": "Cute 3D cartoon boy with big eyes in front of dark Gothic houses",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 13,
+      "file": "ai_013.jpg",
+      "quality": 2,
+      "desc": "Anime-style tough man with sunglasses in neon comic art city backdrop",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 14,
+      "file": "ai_014.jpg",
+      "quality": 3,
+      "desc": "Older woman smiling with bead necklace and text overlay saying Anthropology",
+      "actuallyAI": true,
+      "explanation": "Sac telleri birbirine yapismis gorunuyor, dis yapisi fazla duzgun, kulak detaylari eksik"
+    },
+    {
+      "id": 15,
+      "file": "ai_015.jpg",
+      "quality": 4,
+      "desc": "Man with mustache standing in retro bowling alley wearing patterned shirt",
+      "actuallyAI": true,
+      "explanation": "Gomlek cep detayi bulanik ve okunaksiz, arka plandaki saatler farkli zamanlari gosteriyor, parmaklar belirsiz"
+    },
+    {
+      "id": 16,
+      "file": "ai_016.jpg",
+      "quality": 2,
+      "desc": "Young blonde woman with retro style and text overlay saying Evanna Lynch",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 17,
+      "file": "ai_017.jpg",
+      "quality": 3,
+      "desc": "Ancient Egyptian pharaoh warrior holding a spear in desert landscape",
+      "actuallyAI": true,
+      "explanation": "Zirh detaylari asiri simetrik, ciltteki yansimalar dogal degil, asa tutus noktasi belirsiz"
+    },
+    {
+      "id": 18,
+      "file": "ai_018.jpg",
+      "quality": 2,
+      "desc": "Luigi from Mario holding a gun in hoodie - cartoon character mashup",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 19,
+      "file": "ai_019.jpg",
+      "quality": 2,
+      "desc": "Giant green mech robot standing on mountain landscape with dramatic sky",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 20,
+      "file": "ai_020.jpg",
+      "quality": 1,
+      "desc": "Side-by-side comparison collage of AI-generated vs real portrait with dates",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 21,
+      "file": "ai_021.jpg",
+      "quality": 2,
+      "desc": "Man resembling celebrity as baker with bread and watermarks on image",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 22,
+      "file": "ai_022.jpg",
+      "quality": 2,
+      "desc": "Woman styled as Princess Leia with text Scarlett Johansson overlay",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 23,
+      "file": "ai_023.jpg",
+      "quality": 2,
+      "desc": "Man resembling Peter Dinklage in sitcom scene with text name overlay",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 24,
+      "file": "ai_024.jpg",
+      "quality": 3,
+      "desc": "Anthropomorphic cat mascot in red outfit standing in European city street",
+      "actuallyAI": true,
+      "explanation": "Arka plandaki insanlarin bacaklari ve gölgeleri tutarsiz, kaldirimin perspektifi bozuk"
+    },
+    {
+      "id": 25,
+      "file": "ai_025.jpg",
+      "quality": 3,
+      "desc": "Couple using binoculars in a wide desert landscape with stylized look",
+      "actuallyAI": true,
+      "explanation": "Kadinın parmaklari dürbünde erimis, erkegin sac cizgisi asiri keskin ve plastik gorunumlu"
+    },
+    {
+      "id": 26,
+      "file": "ai_026.jpg",
+      "quality": 2,
+      "desc": "Woman with glasses in suburban setting - clearly digital painting style",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 27,
+      "file": "ai_027.jpg",
+      "quality": 4,
+      "desc": "Young blonde woman wrapped in blanket sitting on city sidewalk in winter",
+      "actuallyAI": true,
+      "explanation": "Eller ve tuttuğu nesne detaysiz, sac dokusu tekrar eden paternler iceriyor, arka plan figuru erimis"
+    },
+    {
+      "id": 28,
+      "file": "ai_028.jpg",
+      "quality": 5,
+      "desc": "Young man with cap and glasses in studio portrait with gray background",
+      "actuallyAI": true,
+      "explanation": "Asiri simetrik yuz yapisi, gozluk cercevesinin kulak arkasi detayi eksik, sakal dokusu tekrarli"
+    },
+    {
+      "id": 29,
+      "file": "ai_029.jpg",
+      "quality": 2,
+      "desc": "Stylized 3D render of cheese-block pyramid surrounded by water in desert",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 30,
+      "file": "ai_030.jpg",
+      "quality": 3,
+      "desc": "Woman in purple jacket watching multiple vintage TV screens from behind",
+      "actuallyAI": true,
+      "explanation": "TV ekranlarindaki goruntuler tutarsiz, masadaki nesneler belirsiz, sac dokusu yapay gorunumlu"
+    },
+    {
+      "id": 31,
+      "file": "ai_031.jpg",
+      "quality": 2,
+      "desc": "Woman selfie in garden with apple tree and fake Twitter post overlay",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 32,
+      "file": "ai_032.jpg",
+      "quality": 5,
+      "desc": "Handsome young man in black puffer jacket with snowy mountains behind",
+      "actuallyAI": true,
+      "explanation": "Yuz asiri simetrik ve kusursuz, sac dalgalarinin her biri ayni patern, ceket fermuari detayi belirsiz"
+    },
+    {
+      "id": 33,
+      "file": "ai_033.jpg",
+      "quality": 3,
+      "desc": "Aggressive koala bear leaping through misty forest with sharp claws",
+      "actuallyAI": true,
+      "explanation": "Koalanin pençeleri gercekci degil, kürk dokusu tekrar eden paternler, arka plan sisi asiri duzgun"
+    },
+    {
+      "id": 34,
+      "file": "ai_034.jpg",
+      "quality": 3,
+      "desc": "US Capitol building with extremist symbol flags at large rally event",
+      "actuallyAI": true,
+      "explanation": "Bayraklardaki semboller tutarsiz, kalabalik detaysiz ve tekrar eden figurler, gokyuzu gecisi yapay"
+    },
+    {
+      "id": 35,
+      "file": "ai_035.jpg",
+      "quality": 2,
+      "desc": "Stylized propaganda poster of young man with text The Public Option",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 36,
+      "file": "ai_036.jpg",
+      "quality": 1,
+      "desc": "Fake PS5 game cover - Assassins Creed Healthcare with Luigi character",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 37,
+      "file": "ai_037.jpg",
+      "quality": 3,
+      "desc": "Creepy deep sea fish with human-like teeth in vintage camcorder footage style",
+      "actuallyAI": true,
+      "explanation": "Dislerin insan benzeri yapisi abartili, vucut orantilari gercek baliga uymuyor, TikTok watermark var"
+    },
+    {
+      "id": 38,
+      "file": "ai_038.jpg",
+      "quality": 4,
+      "desc": "Large bearded man in black hoodie walking on Eastern European street",
+      "actuallyAI": true,
+      "explanation": "Eller ve parmaklar ceplerde gizlenmis, arka plan binalari tekrar eden pencere deseni, sac dokusu yapay"
+    },
+    {
+      "id": 39,
+      "file": "ai_039.jpg",
+      "quality": 4,
+      "desc": "Man taking selfie with black bear on forest hiking trail",
+      "actuallyAI": true,
+      "explanation": "Ayinin agiz yapisi ve disleri dogal degil, selfie tutan el ve telefon gorunmuyor, sac cizgisi keskin"
+    },
+    {
+      "id": 40,
+      "file": "ai_040.jpg",
+      "quality": 5,
+      "desc": "Middle-aged Asian man with glasses smiling in pharmacy or store setting",
+      "actuallyAI": true,
+      "explanation": "Gozluk camindaki yansima tutarsiz, burun-gozluk kavisi asiri puruzsuz, arka plan raflari tekrarli"
+    },
+    {
+      "id": 41,
+      "file": "ai_041.jpg",
+      "quality": 3,
+      "desc": "Man in sparkly disco suit dancing on colorful stage with lights",
+      "actuallyAI": true,
+      "explanation": "Eller ve parmaklar belirsiz, payetli ceket deseni tutarsiz, yuz ile vucut orani biraz bozuk"
+    },
+    {
+      "id": 42,
+      "file": "ai_042.jpg",
+      "quality": 5,
+      "desc": "Black and white vintage portrait of elegant Black woman with pearl necklace",
+      "actuallyAI": true,
+      "explanation": "Kulak detayi eksik, inci kolye taneleri asiri duzgun ve simetrik, sac bukleleri tekrar eden patern"
+    },
+    {
+      "id": 43,
+      "file": "ai_043.jpg",
+      "quality": 1,
+      "desc": "Four elderly men cooking together in a kitchen - appears to be real photo",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 44,
+      "file": "ai_044.jpg",
+      "quality": 3,
+      "desc": "Man in suit posing with orange Muppet-like puppet in office setting",
+      "actuallyAI": true,
+      "explanation": "Yuz dokusu asiri puruzsuz ve plastik, kravatın deseni perspektife uymuyor, arka plan bulanik"
+    },
+    {
+      "id": 45,
+      "file": "ai_045.jpg",
+      "quality": 4,
+      "desc": "Pope Francis in white puffer coat on fashion runway with audience",
+      "actuallyAI": true,
+      "explanation": "Arka plan kalabaligi detaysiz ve erimis, asa tutus noktasi belirsiz, mont dikisleri asiri simetrik"
+    },
+    {
+      "id": 46,
+      "file": "ai_046.jpg",
+      "quality": 2,
+      "desc": "Colorful superhero with cape and surfboard running on beach - cartoon style",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 47,
+      "file": "ai_047.jpg",
+      "quality": 4,
+      "desc": "Blonde woman in floral Gucci outfit with hat in dark moody studio",
+      "actuallyAI": true,
+      "explanation": "Parmak eklemleri belirsiz, kulak kupe detayi havada asili, sac-sapka gecisi dogal degil"
+    },
+    {
+      "id": 48,
+      "file": "ai_048.jpg",
+      "quality": 4,
+      "desc": "Vintage colorized photo of young man celebrating on car with confetti crowd",
+      "actuallyAI": true,
+      "explanation": "Kalabaliktaki yuzler erimis ve tekrar eden, arabanin on camindaki yansima tutarsiz, konfeti asiri duzgun"
+    },
+    {
+      "id": 49,
+      "file": "ai_049.jpg",
+      "quality": 2,
+      "desc": "Anime-style cyborg woman on sci-fi magazine cover with Japanese text",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 50,
+      "file": "ai_050.jpg",
+      "quality": 4,
+      "desc": "Professional woman in black suit at desk with Canadian flag behind her",
+      "actuallyAI": true,
+      "explanation": "Cilt asiri puruzsuz ve porselen gorunumlu, sac telleri birbirine yapismis, eller ve parmaklar belirsiz"
+    },
+    {
+      "id": 51,
+      "file": "ai_051.jpg",
+      "quality": 4,
+      "desc": "Vintage photo of a man playing keyboard at a concert backstage",
+      "actuallyAI": true,
+      "explanation": "Klavye tuşlarının boyutu tutarsız, parmak eklemleri belirsiz ve mikrofon standının perspektifi bozuk."
+    },
+    {
+      "id": 52,
+      "file": "ai_052.jpg",
+      "quality": 3,
+      "desc": "Man dressed as Super Mario eating food outdoors close-up portrait",
+      "actuallyAI": true,
+      "explanation": "Parmak eklemleri ve yiyecek birleşim noktası bulanık, şapka M logosu hafif yamuk ve doku tutarsız."
+    },
+    {
+      "id": 53,
+      "file": "ai_053.jpg",
+      "quality": 1,
+      "desc": "TV static noise pattern black and white screen interference",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 54,
+      "file": "ai_054.jpg",
+      "quality": 2,
+      "desc": "Realistic 3D render of Pokemon Venusaur creature in forest setting",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 55,
+      "file": "ai_055.jpg",
+      "quality": 4,
+      "desc": "Elderly man with white braids and sunglasses in forest portrait",
+      "actuallyAI": true,
+      "explanation": "Cilt dokusu aşırı pürüzsüz, saç örgü geçişleri belirsiz ve güneş gözlüğü çerçevesinde fizik bozukluğu var."
+    },
+    {
+      "id": 56,
+      "file": "ai_056.jpg",
+      "quality": 1,
+      "desc": "Side-by-side comparison of two kayak POV photos collage format",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 57,
+      "file": "ai_057.jpg",
+      "quality": 4,
+      "desc": "Mushroom cloud explosion viewed through airplane window vintage look",
+      "actuallyAI": true,
+      "explanation": "Uçak pencere çerçevesinin iç kısmında ışık yansıması tutarsız, patlama dumanı fazla simetrik."
+    },
+    {
+      "id": 58,
+      "file": "ai_058.jpg",
+      "quality": 2,
+      "desc": "Red dragon warrior character in anime martial arts style illustration",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 59,
+      "file": "ai_059.jpg",
+      "quality": 4,
+      "desc": "Group of teenagers sitting with skateboards at outdoor skate spot",
+      "actuallyAI": true,
+      "explanation": "Arka plandaki figürlerin yüz detayları erimiş, kaykay tekerlekleri ve gölge yönleri tutarsız."
+    },
+    {
+      "id": 60,
+      "file": "ai_060.jpg",
+      "quality": 3,
+      "desc": "Demonic creature sitting beside elderly woman in bed horror scene",
+      "actuallyAI": true,
+      "explanation": "Yaratık ile yatak arasındaki gölge tutarsız, yaşlı kadının saç ve yastık birleşimi bulanık."
+    },
+    {
+      "id": 61,
+      "file": "ai_061.jpg",
+      "quality": 1,
+      "desc": "Screenshot of SD Paint AI tool showing illustration and sketch side-by-side",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 62,
+      "file": "ai_062.jpg",
+      "quality": 5,
+      "desc": "Vintage sepia military portrait of young soldier in uniform and cap",
+      "actuallyAI": true,
+      "explanation": "Kulak yapısı asimetrik ve bulanık, üniforma yaka detayları belirsiz, kağıt eskitme deseni fazla tekrarlı."
+    },
+    {
+      "id": 63,
+      "file": "ai_063.jpg",
+      "quality": 1,
+      "desc": "Side-by-side real photo vs anime version of girl walking outdoors",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 64,
+      "file": "ai_064.jpg",
+      "quality": 1,
+      "desc": "Screenshot of AI image generation tool interface with lion photo",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 65,
+      "file": "ai_065.jpg",
+      "quality": 4,
+      "desc": "Middle-aged man taking selfie in bedroom casual gray t-shirt",
+      "actuallyAI": true,
+      "explanation": "Uzanan kolun orantısı bozuk, arka plandaki ayna yansıması ile gerçek pozisyon uyuşmuyor."
+    },
+    {
+      "id": 66,
+      "file": "ai_066.jpg",
+      "quality": 1,
+      "desc": "Celebrity face with spaghetti coming out of mouth with watermark",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 67,
+      "file": "ai_067.jpg",
+      "quality": 2,
+      "desc": "Japanese snowy village scene with QR code elements embedded in architecture",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 68,
+      "file": "ai_068.jpg",
+      "quality": 3,
+      "desc": "Man in pajama robe playing synthesizer keyboard with microphone at home",
+      "actuallyAI": true,
+      "explanation": "Sağ elin parmakları klavye tuşlarında erimiş, bornoz desenindeki hayvan figürleri tekrarda bozuluyor."
+    },
+    {
+      "id": 69,
+      "file": "ai_069.jpg",
+      "quality": 3,
+      "desc": "Fried eggs growing on plant stems like flowers in garden sunlight",
+      "actuallyAI": true,
+      "explanation": "Yumurta kenarlarının bitki saplarıyla birleştiği noktalar fiziksel olarak imkansız ve doku geçişi yapay."
+    },
+    {
+      "id": 70,
+      "file": "ai_070.jpg",
+      "quality": 1,
+      "desc": "I Robot movie meme about AI drawing hands with text overlay",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 71,
+      "file": "ai_071.jpg",
+      "quality": 1,
+      "desc": "Photo of hand holding anime action figure with text overlay",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 72,
+      "file": "ai_072.jpg",
+      "quality": 3,
+      "desc": "Red and black colored turtle with geometric shell pattern on ground",
+      "actuallyAI": true,
+      "explanation": "Kabuk deseni aşırı simetrik ve mekanik görünümlü, baş ile kabuk birleşimi yapısal olarak tutarsız."
+    },
+    {
+      "id": 73,
+      "file": "ai_073.jpg",
+      "quality": 1,
+      "desc": "Four-panel anime meme about AI art generation with text overlay",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 74,
+      "file": "ai_074.jpg",
+      "quality": 1,
+      "desc": "Meme showing AI-generated deformed handshakes with text overlay collage",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 75,
+      "file": "ai_075.jpg",
+      "quality": 3,
+      "desc": "Marcus Aurelius bust compared to AI-generated photorealistic face recreation",
+      "actuallyAI": true,
+      "explanation": "Sağ taraftaki yüzde saç bukleleri fazla düzenli, cilt dokusu aşırı pürüzsüz ve göz irisi detaysız."
+    },
+    {
+      "id": 76,
+      "file": "ai_076.jpg",
+      "quality": 2,
+      "desc": "Anime style girl in black outfit standing in blue-tinted room",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 77,
+      "file": "ai_077.jpg",
+      "quality": 1,
+      "desc": "Meme comparing anti-AI stance vs using Photoshop Generative Fill",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 78,
+      "file": "ai_078.jpg",
+      "quality": 1,
+      "desc": "Adobe logo on white background corporate branding image",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 79,
+      "file": "ai_079.jpg",
+      "quality": 4,
+      "desc": "Ancient warrior selfie in front of Trojan horse historical fantasy scene",
+      "actuallyAI": true,
+      "explanation": "Ön plandaki yüzde cilt dokusu aşırı pürüzsüz, arka plan askerlerinin detayları erimiş ve perspektif bozuk."
+    },
+    {
+      "id": 80,
+      "file": "ai_080.jpg",
+      "quality": 1,
+      "desc": "Star Wars Anakin Padme four-panel meme about inpainting with text",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 81,
+      "file": "ai_081.jpg",
+      "quality": 1,
+      "desc": "Screenshot of AI poster creation tool interface in a game",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 82,
+      "file": "ai_082.jpg",
+      "quality": 1,
+      "desc": "Screenshot of Photoshop with Stable Diffusion alpaca plugin interface",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 83,
+      "file": "ai_083.jpg",
+      "quality": 1,
+      "desc": "Side-by-side movie scene comparison original vs AI de-aged version",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 84,
+      "file": "ai_084.jpg",
+      "quality": 3,
+      "desc": "Young blonde woman in purple-lit gaming room looking sideways portrait",
+      "actuallyAI": true,
+      "explanation": "Saç telleri ışık geçişinde erimiş, sol kol ile gövde birleşimi anatomik olarak tutarsız görünüyor."
+    },
+    {
+      "id": 85,
+      "file": "ai_085.jpg",
+      "quality": 2,
+      "desc": "AI-generated medieval European village painting with surreal repeating rooftops",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 86,
+      "file": "ai_086.jpg",
+      "quality": 1,
+      "desc": "Almost completely dark blurry image with faint blue light traces",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 87,
+      "file": "ai_087.jpg",
+      "quality": 1,
+      "desc": "Game screenshot showing AI poster creation interface with anime characters",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 88,
+      "file": "ai_088.jpg",
+      "quality": 4,
+      "desc": "Young blonde woman in dark ribbed sweater studio portrait photorealistic",
+      "actuallyAI": true,
+      "explanation": "Cilt aşırı pürüzsüz ve gözeneksiz, saç telleri tek tek değil kütle halinde, göz irisi detaysız."
+    },
+    {
+      "id": 89,
+      "file": "ai_089.jpg",
+      "quality": 1,
+      "desc": "Real photo of vintage telephone switchboard equipment in green room",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 90,
+      "file": "ai_090.jpg",
+      "quality": 1,
+      "desc": "Screenshot of Photoshop with Stable Diffusion getalpaca plugin empty canvas",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 91,
+      "file": "ai_091.jpg",
+      "quality": 2,
+      "desc": "Anime-style glowing hand touching illuminated green leaves dark background",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 92,
+      "file": "ai_092.jpg",
+      "quality": 1,
+      "desc": "Meme comparing cartoon angry man vs AI realistic bearded man",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 93,
+      "file": "ai_093.jpg",
+      "quality": 4,
+      "desc": "Profile portrait of woman with curly red-brown hair studio lighting",
+      "actuallyAI": true,
+      "explanation": "Boyun ve omuz birleşiminde anatomik tutarsızlık var, saç bukleleri tekrar eden desende ve cilt aşırı pürüzsüz."
+    },
+    {
+      "id": 94,
+      "file": "ai_094.jpg",
+      "quality": 1,
+      "desc": "Star Trek Picard meme with long text overlay about tea prompt",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 95,
+      "file": "ai_095.jpg",
+      "quality": 2,
+      "desc": "Surreal corn field with giant corn-shaped tornado storm clouds lightning",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 96,
+      "file": "ai_096.jpg",
+      "quality": 1,
+      "desc": "AI girlfriend meme with blonde woman photo vs GPU hardware",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 97,
+      "file": "ai_097.jpg",
+      "quality": 2,
+      "desc": "Person in suit fishing while standing in water low quality blurry",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 98,
+      "file": "ai_098.jpg",
+      "quality": 4,
+      "desc": "Blonde woman in black outfit lying on green grass looking up",
+      "actuallyAI": true,
+      "explanation": "Saç tellerinin çim üzerindeki geçişi çok pürüzsüz, yüz hatlarında aşırı düzgünlük ve gölgelendirme yapay."
+    },
+    {
+      "id": 99,
+      "file": "ai_099.jpg",
+      "quality": 1,
+      "desc": "Real video screenshot of person walking through glass door with text",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 100,
+      "file": "ai_100.jpg",
+      "quality": 1,
+      "desc": "GTA game character vs AI-enhanced realistic version side-by-side comparison",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 101,
+      "file": "ai_101.jpg",
+      "quality": 4,
+      "desc": "Blonde woman in white blouse sitting at table with cupcakes",
+      "actuallyAI": true,
+      "explanation": "Parmaklar ve eller belirsiz, arka plandaki insanlar bulanık ve şekilsiz, cilt aşırı pürüzsüz."
+    },
+    {
+      "id": 102,
+      "file": "ai_102.jpg",
+      "quality": 1,
+      "desc": "Screenshot of Photoshop interface with blank white canvas",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 103,
+      "file": "ai_103.jpg",
+      "quality": 2,
+      "desc": "Anime-style pink-haired girl playing guitar in lightning storm",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 104,
+      "file": "ai_104.jpg",
+      "quality": 2,
+      "desc": "Dark stylized digital portrait of a woman with glowing eyes",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 105,
+      "file": "ai_105.jpg",
+      "quality": 1,
+      "desc": "Real photo at Disneyland with text overlay arrows saying Remove",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 106,
+      "file": "ai_106.jpg",
+      "quality": 3,
+      "desc": "Man standing face-to-face with a humanoid female robot in store",
+      "actuallyAI": true,
+      "explanation": "Robotun yüzü aşırı gerçekçi ama vücut birleşim noktaları tutarsız, arka plan tabelası ters yazılmış."
+    },
+    {
+      "id": 107,
+      "file": "ai_107.jpg",
+      "quality": 3,
+      "desc": "Destroyed city with buildings on fire and thick smoke rising",
+      "actuallyAI": true,
+      "explanation": "Duman ve alev desenleri tekrarlı, bina yapıları fiziksel olarak imkansız şekilde çökmüş, perspektif tutarsız."
+    },
+    {
+      "id": 108,
+      "file": "ai_108.jpg",
+      "quality": 1,
+      "desc": "Meme collage comparing AI art progress with reaction faces",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 109,
+      "file": "ai_109.jpg",
+      "quality": 1,
+      "desc": "Comic strip meme about AI artist prompts on subway",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 110,
+      "file": "ai_110.jpg",
+      "quality": 1,
+      "desc": "Grid of nine low-resolution pixelated animal sketches",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 111,
+      "file": "ai_111.jpg",
+      "quality": 4,
+      "desc": "Four boys in colorful winter hats resembling South Park characters in real life",
+      "actuallyAI": true,
+      "explanation": "Yüz detayları aşırı düzgün, kumaş dokuları plastik görünümlü, arka plan yapay şekilde bulanık."
+    },
+    {
+      "id": 112,
+      "file": "ai_112.jpg",
+      "quality": 4,
+      "desc": "Man in orange robe with arms outstretched among riot police",
+      "actuallyAI": true,
+      "explanation": "Polislerin yüzleri birbirine benzer ve bulanık, ayaklar havada asılı, kumaş kıvrımları fizik dışı."
+    },
+    {
+      "id": 113,
+      "file": "ai_113.jpg",
+      "quality": 2,
+      "desc": "Fantasy door with Van Gogh starry night pattern in dark sci-fi setting",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 114,
+      "file": "ai_114.jpg",
+      "quality": 3,
+      "desc": "Elf-eared woman in McDonald's uniform working at the counter",
+      "actuallyAI": true,
+      "explanation": "Sivri kulaklar fantastik ama ortam fotogerçekçi, cilt üzerindeki dövme desenleri tutarsız ve bulanık."
+    },
+    {
+      "id": 115,
+      "file": "ai_115.jpg",
+      "quality": 1,
+      "desc": "Meme showing salmon fillet pieces floating in river water",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 116,
+      "file": "ai_116.jpg",
+      "quality": 2,
+      "desc": "Political painting of Jesus holding sign surrounded by angry people in red hats",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 117,
+      "file": "ai_117.jpg",
+      "quality": 2,
+      "desc": "Surreal cosmic scene with man in suit surrounded by planets and galaxies",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 118,
+      "file": "ai_118.jpg",
+      "quality": 2,
+      "desc": "Dark painting of muscular mythological figure punching through surface",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 119,
+      "file": "ai_119.jpg",
+      "quality": 3,
+      "desc": "Giant golden statue labeled TRIUMPH on pier with NYC skyline behind",
+      "actuallyAI": true,
+      "explanation": "Heykelin vücut oranları fiziksel olarak imkansız, arka plandaki köprü ve binalar ölçek açısından tutarsız."
+    },
+    {
+      "id": 120,
+      "file": "ai_120.jpg",
+      "quality": 3,
+      "desc": "Woman lying on bed with surreal alien creature floating above her",
+      "actuallyAI": true,
+      "explanation": "Kadının cildi ve yatak dokusu fotogerçekçi ama üstteki yaratığın dokusu tutarsız, gölgeler uyumsuz."
+    },
+    {
+      "id": 121,
+      "file": "ai_121.jpg",
+      "quality": 1,
+      "desc": "Screenshot of a tweet about AI art being real art",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 122,
+      "file": "ai_122.jpg",
+      "quality": 2,
+      "desc": "Giant surreal eye hovering over futuristic cityscape",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 123,
+      "file": "ai_123.jpg",
+      "quality": 3,
+      "desc": "Young blonde girl with red headband reading a book, digital art style",
+      "actuallyAI": true,
+      "explanation": "Gözler aşırı parlak ve cam gibi, saç telleri bireysel değil kütle halinde, kitap sayfaları detaysız."
+    },
+    {
+      "id": 124,
+      "file": "ai_124.jpg",
+      "quality": 4,
+      "desc": "Aerial view of Middle Eastern desert city with mud-brick architecture",
+      "actuallyAI": true,
+      "explanation": "Binalar tekrarlayan kalıplarla dizilmiş, pencere detayları yakınlaşınca kaybolur, ağaçlar klonlanmış görünüyor."
+    },
+    {
+      "id": 125,
+      "file": "ai_125.jpg",
+      "quality": 3,
+      "desc": "Roman soldier selfie surrounded by screaming goth women in crowd",
+      "actuallyAI": true,
+      "explanation": "Kadınların yüzleri birbirine çok benzer, dişler ve ağızlar deforme, zırh detayları tutarsız."
+    },
+    {
+      "id": 126,
+      "file": "ai_126.jpg",
+      "quality": 5,
+      "desc": "Man in black shirt smiling for selfie with city sunset behind him",
+      "actuallyAI": true,
+      "explanation": "Kulak detayları hafif bulanık, sakal çizgisi aşırı keskin, arka plan bokeh'i dijital kalıplı ve tekrarlı."
+    },
+    {
+      "id": 127,
+      "file": "ai_127.jpg",
+      "quality": 4,
+      "desc": "Backyard barbecue party with people grilling food and socializing",
+      "actuallyAI": true,
+      "explanation": "Şişe etiketleri okunamaz ve bulanık, arka plandaki insanların yüzleri şekilsiz, ızgara detayları tutarsız."
+    },
+    {
+      "id": 128,
+      "file": "ai_128.jpg",
+      "quality": 3,
+      "desc": "Green emerald gemstone sculpted into S-shape on marble surface",
+      "actuallyAI": true,
+      "explanation": "Bu şekilde kesilmiş bir zümrüt fiziksel olarak imkansız, iç yansımalar ve kırılmalar tutarsız."
+    },
+    {
+      "id": 129,
+      "file": "ai_129.jpg",
+      "quality": 1,
+      "desc": "Elon Musk deepfake screenshot with Fox News overlay and quote text",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 130,
+      "file": "ai_130.jpg",
+      "quality": 3,
+      "desc": "Close-up portrait of Asian man in gray suit with intense stare",
+      "actuallyAI": true,
+      "explanation": "Yüz oranları hafif bozuk, kulaklar asimetrik, sakal çizgisi aşırı düzenli ve yapay görünümlü."
+    },
+    {
+      "id": 131,
+      "file": "ai_131.jpg",
+      "quality": 1,
+      "desc": "AI-themed comic strip meme about apps, art and AI girlfriend",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 132,
+      "file": "ai_132.jpg",
+      "quality": 5,
+      "desc": "Polaroid-style photo of person sitting in car at night with messy hair",
+      "actuallyAI": true,
+      "explanation": "Polaroid çerçevesi ve film greni mükemmel taklit ama yüz detayları bulanık, parmaklar ve direksiyon tutarsız."
+    },
+    {
+      "id": 133,
+      "file": "ai_133.jpg",
+      "quality": 2,
+      "desc": "Obese Statue of Liberty eating pizza and holding Coca-Cola can",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 134,
+      "file": "ai_134.jpg",
+      "quality": 3,
+      "desc": "Side-by-side sketch and 3D render of a creepy small creature",
+      "actuallyAI": true,
+      "explanation": "Kalem çizimi ve 3D model birlikte sunulmuş, doku geçişleri ve parmak detayları yapay görünümlü."
+    },
+    {
+      "id": 135,
+      "file": "ai_135.jpg",
+      "quality": 1,
+      "desc": "Garbage Pail Kids style political satire trading card illustration",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 136,
+      "file": "ai_136.jpg",
+      "quality": 1,
+      "desc": "Meme with AI-generated ginger bread man joke and text overlay",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 137,
+      "file": "ai_137.jpg",
+      "quality": 4,
+      "desc": "Woman in pink dress on messy couch watching TV and checking phone",
+      "actuallyAI": true,
+      "explanation": "Eller ve telefon tutma pozisyonu garip, şişe etiketleri okunamaz, TV ekranındaki yüzler bulanık."
+    },
+    {
+      "id": 138,
+      "file": "ai_138.jpg",
+      "quality": 2,
+      "desc": "Cartoon-style group of people laughing at computer screen showing drawing",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 139,
+      "file": "ai_139.jpg",
+      "quality": 2,
+      "desc": "Before-after comparison of skeleton illustration with exposed brain",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 140,
+      "file": "ai_140.jpg",
+      "quality": 2,
+      "desc": "Sci-fi concept art of Earth with giant orbital ring structure in space",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 141,
+      "file": "ai_141.jpg",
+      "quality": 2,
+      "desc": "Surreal 3D render of a worm creature curled inside a leather belt",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 142,
+      "file": "ai_142.jpg",
+      "quality": 2,
+      "desc": "Cloud shaped like a white cat floating in blue sky",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 143,
+      "file": "ai_143.jpg",
+      "quality": 3,
+      "desc": "Overweight soldier eating hamburger during snowy battlefield with helicopters",
+      "actuallyAI": true,
+      "explanation": "Askerin yüzü ve elleri orantısız, hamburger dokusu yapay, arka plandaki helikopter detaysız ve bulanık."
+    },
+    {
+      "id": 144,
+      "file": "ai_144.jpg",
+      "quality": 3,
+      "desc": "Surreal sculpture of human head profile merging with cityscape at sunset",
+      "actuallyAI": true,
+      "explanation": "Yüz profili ile şehir manzarası geçişi çok akıcı ama kırık doku detayları fiziksel olarak tutarsız."
+    },
+    {
+      "id": 145,
+      "file": "ai_145.jpg",
+      "quality": 1,
+      "desc": "Side-by-side comparison of two waterfall photos labeled A and B",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 146,
+      "file": "ai_146.jpg",
+      "quality": 2,
+      "desc": "Fantasy RPG game page with goblin king character and letter text",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 147,
+      "file": "ai_147.jpg",
+      "quality": 4,
+      "desc": "Man in suit and red tie wearing red cap with altered text at rally",
+      "actuallyAI": true,
+      "explanation": "Cilt dokusu aşırı pürüzsüz, şapka yazısı değiştirilmiş görünüyor, arka plan yüzleri belirsiz ve bulanık."
+    },
+    {
+      "id": 148,
+      "file": "ai_148.jpg",
+      "quality": 2,
+      "desc": "Political cartoon of man at desk with armed guard and speech bubble",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 149,
+      "file": "ai_149.jpg",
+      "quality": 2,
+      "desc": "Two-panel political cartoon of woman in red hat with speech bubbles",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 150,
+      "file": "ai_150.jpg",
+      "quality": 4,
+      "desc": "Blonde woman smiling in empty theater auditorium with red seats",
+      "actuallyAI": true,
+      "explanation": "Cilt aşırı pürüzsüz ve gözeneksiz, saç telleri kenardan yapay geçiş yapıyor, koltuk desenleri tekrarlı."
+    },
+    {
+      "id": 151,
+      "file": "ai_151.jpg",
+      "quality": 1,
+      "desc": "Cartoon illustration of medieval fire scene with text INCENDIVM overlay",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 152,
+      "file": "ai_152.jpg",
+      "quality": 2,
+      "desc": "Abstract ethereal light beam descending through cosmic clouds and nebula",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 153,
+      "file": "ai_153.jpg",
+      "quality": 2,
+      "desc": "Cthulhu-like tentacle-faced monsters crouching in medieval village street",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 154,
+      "file": "ai_154.jpg",
+      "quality": 1,
+      "desc": "Political meme poster with bold text overlay and propaganda art style",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 155,
+      "file": "ai_155.jpg",
+      "quality": 1,
+      "desc": "Fake CNN breaking news screenshot with absurd composite political image",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 156,
+      "file": "ai_156.jpg",
+      "quality": 1,
+      "desc": "Fantasy scene of Ghostbusters shooting beams at religious figure in sky",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 157,
+      "file": "ai_157.jpg",
+      "quality": 1,
+      "desc": "Digital painting of bearded man with AI prompt text visible below image",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 158,
+      "file": "ai_158.jpg",
+      "quality": 1,
+      "desc": "Political meme showing dystopian camp scene with large text overlays",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 159,
+      "file": "ai_159.jpg",
+      "quality": 2,
+      "desc": "Surreal dog body going through pipe bending impossibly with sneakers",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 160,
+      "file": "ai_160.jpg",
+      "quality": 2,
+      "desc": "Hyper-detailed colorful fantasy dragon eye macro shot with ornate textures",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 161,
+      "file": "ai_161.jpg",
+      "quality": 4,
+      "desc": "Young blonde woman with braids and straw hat petting cat in cafe",
+      "actuallyAI": true,
+      "explanation": "Parmak eklem sayısı ve sağ elin kemik yapısı doğal değil, cilt aşırı pürüzsüz ve göz irisi fazla parlak."
+    },
+    {
+      "id": 162,
+      "file": "ai_162.jpg",
+      "quality": 2,
+      "desc": "Anime-style purple-haired muscular woman pushing weighted sled on rooftop",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 163,
+      "file": "ai_163.jpg",
+      "quality": 3,
+      "desc": "Woman with dragon tattoo on back wearing black kimono holding katana",
+      "actuallyAI": true,
+      "explanation": "Dövme kenarları ciltle doğal olmayan şekilde kaynaşmıyor, saç ve kulak detayları aşırı kusursuz."
+    },
+    {
+      "id": 164,
+      "file": "ai_164.jpg",
+      "quality": 3,
+      "desc": "Blonde woman in blue leather jacket and fighting gloves in boxing gym",
+      "actuallyAI": true,
+      "explanation": "Eldiven detayları tutarsız, ceket yüzey dokusu plastik gibi ve göz bebekleri aşırı simetrik."
+    },
+    {
+      "id": 165,
+      "file": "ai_165.jpg",
+      "quality": 2,
+      "desc": "Fantasy queen in ornate silver armor sitting on throne with sword",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 166,
+      "file": "ai_166.jpg",
+      "quality": 2,
+      "desc": "Surreal psychedelic giant eye in colorful melting desert landscape",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 167,
+      "file": "ai_167.jpg",
+      "quality": 5,
+      "desc": "Young blonde woman sitting outdoors at night in casual grey t-shirt",
+      "actuallyAI": true,
+      "explanation": "Sağ elin parmakları zeminde garip bükülererek erimiş, sacın alt uçları dokusuz kaybolmuş."
+    },
+    {
+      "id": 168,
+      "file": "ai_168.jpg",
+      "quality": 2,
+      "desc": "Fantasy elf woman casting glowing magic spell in dark enchanted forest",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 169,
+      "file": "ai_169.jpg",
+      "quality": 2,
+      "desc": "Roman female gladiator warrior with helmet and fur cloak in temple",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 170,
+      "file": "ai_170.jpg",
+      "quality": 2,
+      "desc": "Post-apocalyptic warrior woman with dreadlocks holding katana over ruined city",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 171,
+      "file": "ai_171.jpg",
+      "quality": 2,
+      "desc": "Psychedelic neon-colored skull with mushrooms and organic swirling patterns",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 172,
+      "file": "ai_172.jpg",
+      "quality": 3,
+      "desc": "Chun-Li cosplay style woman in blue qipao doing martial arts pose",
+      "actuallyAI": true,
+      "explanation": "Sol elin parmakları anatomik olarak yanlış, kıyafet desenleri bazı yerlerde eriyerek kaybolmuş."
+    },
+    {
+      "id": 173,
+      "file": "ai_173.jpg",
+      "quality": 2,
+      "desc": "Yin-yang symbol made of swirling clouds moon and cosmic elements",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 174,
+      "file": "ai_174.jpg",
+      "quality": 2,
+      "desc": "Colorful cartoon-style alien desert campsite with tent planets and campfire",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 175,
+      "file": "ai_175.jpg",
+      "quality": 2,
+      "desc": "Pretty witch stirring glowing magical cauldron with sparkles and black cat",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 176,
+      "file": "ai_176.jpg",
+      "quality": 2,
+      "desc": "Retro sci-fi pin-up style woman in orange suit with goggles and headphones",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 177,
+      "file": "ai_177.jpg",
+      "quality": 3,
+      "desc": "Victorian-era red-haired young man in ornate dark coat portrait style",
+      "actuallyAI": true,
+      "explanation": "Saç telleri tek tek çizilmiş gibi yapay görünüyor, kulak ve yaka detayları aşırı simetrik."
+    },
+    {
+      "id": 178,
+      "file": "ai_178.jpg",
+      "quality": 4,
+      "desc": "Brunette woman in rose-gold satin mini dress posing by sunlit door",
+      "actuallyAI": true,
+      "explanation": "Parmaklar elbise kenarında erimiş görünüyor, cilt dokusu aşırı airbrushed ve gölge yönleri tutarsız."
+    },
+    {
+      "id": 179,
+      "file": "ai_179.jpg",
+      "quality": 3,
+      "desc": "Gothic woman with purple hair in black corset and lace at nightclub",
+      "actuallyAI": true,
+      "explanation": "Saç rengi geçişleri doğal değil, parmak eklemleri belirsiz ve arka plan insanları erimiş."
+    },
+    {
+      "id": 180,
+      "file": "ai_180.jpg",
+      "quality": 2,
+      "desc": "Dark fantasy female warrior in spiked armor with fire and watermark",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 181,
+      "file": "ai_181.jpg",
+      "quality": 2,
+      "desc": "Colorful stylized illustration of retro train at sunset with swirling clouds",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 182,
+      "file": "ai_182.jpg",
+      "quality": 2,
+      "desc": "Psychedelic colorful pop-art style bear looking up with neon background",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 183,
+      "file": "ai_183.jpg",
+      "quality": 2,
+      "desc": "Dark cyberpunk female soldier with red glowing weapon and tattoos",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 184,
+      "file": "ai_184.jpg",
+      "quality": 2,
+      "desc": "Coffee cup with ImagineArt text and steam forming woman silhouette shape",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 185,
+      "file": "ai_185.jpg",
+      "quality": 2,
+      "desc": "Two anime-style gothic women with red and purple hair taking selfie",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 186,
+      "file": "ai_186.jpg",
+      "quality": 3,
+      "desc": "Blue-haired archer woman with war paint in misty forest looking back",
+      "actuallyAI": true,
+      "explanation": "Saç rengi geçişi doğal değil, yüz detayları aşırı pürüzsüz ve arka plan ağaçları tekrarlı desen."
+    },
+    {
+      "id": 187,
+      "file": "ai_187.jpg",
+      "quality": 2,
+      "desc": "Hyper-detailed neon Aztec or Mayan warrior head sculpture with headdress",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 188,
+      "file": "ai_188.jpg",
+      "quality": 2,
+      "desc": "Psychedelic neon anatomical figures of man and woman facing each other",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 189,
+      "file": "ai_189.jpg",
+      "quality": 3,
+      "desc": "Elf woman with pointed ears green eyes in enchanted forest portrait",
+      "actuallyAI": true,
+      "explanation": "Sivri kulaklar fantazi unsuru, ama yüz çok gerçekçi; saç-kulak geçişi ve kolye zinciri yapay."
+    },
+    {
+      "id": 190,
+      "file": "ai_190.jpg",
+      "quality": 3,
+      "desc": "Chaotic living room scene with angry family members and police officer shouting",
+      "actuallyAI": true,
+      "explanation": "Yüz ifadeleri aşırı abartılı, polis üniformaları tutarsız ve yerdeki objeler erimiş görünüyor."
+    },
+    {
+      "id": 191,
+      "file": "ai_191.jpg",
+      "quality": 4,
+      "desc": "Two men smoking cigarettes on porch at night in cinematic moody lighting",
+      "actuallyAI": true,
+      "explanation": "Sigara tutan parmaklar anatomik olarak yanlış, sol kişinin saç çizgisi yapay ve kulak detayları eksik."
+    },
+    {
+      "id": 192,
+      "file": "ai_192.jpg",
+      "quality": 3,
+      "desc": "Smiling African man in traditional attire driving with tanks in background",
+      "actuallyAI": true,
+      "explanation": "Diş yapısı aşırı kusursuz, geleneksel kıyafet desenleri tekrarlı ve arka plan tankları perspektif hatalı."
+    },
+    {
+      "id": 193,
+      "file": "ai_193.jpg",
+      "quality": 4,
+      "desc": "Massive muscular powerlifter doing heavy squat surrounded by cheering crowd in gym",
+      "actuallyAI": true,
+      "explanation": "Kolların kas yapısı orantısız, arka plandaki izleyicilerin yüzleri erimiş ve bar plakası detayları tutarsız."
+    },
+    {
+      "id": 194,
+      "file": "ai_194.jpg",
+      "quality": 4,
+      "desc": "1980s style teenage girl with big blonde hair smiling in classroom",
+      "actuallyAI": true,
+      "explanation": "Diş sırası aşırı mükemmel, saç dokusu tekrarlı örüntü içeriyor ve parmak kemikleri belirsiz."
+    },
+    {
+      "id": 195,
+      "file": "ai_195.jpg",
+      "quality": 2,
+      "desc": "Illustrated 3D cartoon map of United States with landmarks and state names",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 196,
+      "file": "ai_196.jpg",
+      "quality": 2,
+      "desc": "Retro 1950s illustration style man shocked by woman in fairy costume",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 197,
+      "file": "ai_197.jpg",
+      "quality": 1,
+      "desc": "Cartoon marijuana leaf monsters scaring child in colorful bedroom scene",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 198,
+      "file": "ai_198.jpg",
+      "quality": 4,
+      "desc": "Black and white vintage photo of two men in fedoras smoking in car",
+      "actuallyAI": true,
+      "explanation": "Sağ kişinin parmak yapısı tutarsız, direksiyon detayları erimiş ve yüz hatları aşırı simetrik."
+    },
+    {
+      "id": 199,
+      "file": "ai_199.jpg",
+      "quality": 3,
+      "desc": "Man with cartoon-like yellow Simpsons face speaking with microphone on stage",
+      "actuallyAI": true,
+      "explanation": "Gerçekçi vücut ile karikatür yüz karışımı AI üretimi, el parmakları ve mikrofon tutuşu bozuk."
+    },
+    {
+      "id": 200,
+      "file": "ai_200.jpg",
+      "quality": 2,
+      "desc": "Beach-themed gaming room with PC setup chair and ocean mural text June",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 201,
+      "file": "ai_201.jpg",
+      "quality": 1,
+      "desc": "AI-generated fake movie poster with garbled text and distorted faces",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 202,
+      "file": "ai_202.jpg",
+      "quality": 2,
+      "desc": "Fantasy Dairy Queen themed hotel room with ice cream bed design",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 203,
+      "file": "ai_203.jpg",
+      "quality": 1,
+      "desc": "AI-generated fake PS4 game cover Of Mice and Men cartoon style",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 204,
+      "file": "ai_204.jpg",
+      "quality": 2,
+      "desc": "Fake Lays chip bag with Burnt Popcorn and Ketchup flavor text",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 205,
+      "file": "ai_205.jpg",
+      "quality": 1,
+      "desc": "Cartoon dinosaur wearing shirt and tie studying at a desk",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 206,
+      "file": "ai_206.jpg",
+      "quality": 1,
+      "desc": "Superhero characters posing in front of burning towers controversial scene",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 207,
+      "file": "ai_207.jpg",
+      "quality": 2,
+      "desc": "Hyper-detailed AI burger with pineapple and ham text overlay March",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 208,
+      "file": "ai_208.jpg",
+      "quality": 2,
+      "desc": "Digital illustration of woman child and ghost in vintage style",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 209,
+      "file": "ai_209.jpg",
+      "quality": 3,
+      "desc": "Extreme close-up of reptile eye reflecting a bridge and cityscape",
+      "actuallyAI": true,
+      "explanation": "Göz içindeki yansıma fiziksel olarak imkansız derecede detaylı ve perspektif tutarsız."
+    },
+    {
+      "id": 210,
+      "file": "ai_210.jpg",
+      "quality": 1,
+      "desc": "Simple cartoon maid character holding tea tray flat illustration style",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 211,
+      "file": "ai_211.jpg",
+      "quality": 2,
+      "desc": "Surreal hybrid animals with wrong proportions lion giraffe mashup scene",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 212,
+      "file": "ai_212.jpg",
+      "quality": 2,
+      "desc": "Man painting portraits with a Shiba Inu dog dressed as police",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 213,
+      "file": "ai_213.jpg",
+      "quality": 1,
+      "desc": "Fake comedy movie poster with garbled text and cartoon style faces",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 214,
+      "file": "ai_214.jpg",
+      "quality": 2,
+      "desc": "Surreal giant cheese monster with human face in desert room setting",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 215,
+      "file": "ai_215.jpg",
+      "quality": 1,
+      "desc": "Screenshot of AI pose tool showing Danny DeVito in different poses",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 216,
+      "file": "ai_216.jpg",
+      "quality": 1,
+      "desc": "GitHub repository screenshot for ComfyUI LLM Vision plugin page",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 217,
+      "file": "ai_217.jpg",
+      "quality": 2,
+      "desc": "Four panel grid of anime-style mecha robot with explosions digital art",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 218,
+      "file": "ai_218.jpg",
+      "quality": 1,
+      "desc": "Marketing banner with text Comfy raised 17 million funding announcement",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 219,
+      "file": "ai_219.jpg",
+      "quality": 4,
+      "desc": "Old weathered wooden door with lion head brass knocker and letterbox",
+      "actuallyAI": true,
+      "explanation": "Ahşap dokusundaki tekrar eden desen ve aslan kafası detaylarındaki simetri fazla kusursuz."
+    },
+    {
+      "id": 220,
+      "file": "ai_220.jpg",
+      "quality": 1,
+      "desc": "Actor in elaborate Korean costume on green screen film set backstage",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 221,
+      "file": "ai_221.jpg",
+      "quality": 1,
+      "desc": "Blurry close-up screenshot of an eye with software UI toolbar visible",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 222,
+      "file": "ai_222.jpg",
+      "quality": 1,
+      "desc": "Collage showing AI workflow reference photos and neon-glow stylized portrait result",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 223,
+      "file": "ai_223.jpg",
+      "quality": 1,
+      "desc": "Collage showing 3D cartoon character creation from reference photo pose skeleton",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 224,
+      "file": "ai_224.jpg",
+      "quality": 1,
+      "desc": "ComfyUI node editor screenshot showing Frozen Elsa AI-generated character preview",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 225,
+      "file": "ai_225.jpg",
+      "quality": 1,
+      "desc": "Browser screenshot of ComfyDeploy community workflows gallery webpage interface",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 226,
+      "file": "ai_226.jpg",
+      "quality": 1,
+      "desc": "Face tracking software demo with AI portrait of woman on monitor",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 227,
+      "file": "ai_227.jpg",
+      "quality": 4,
+      "desc": "Miniature chef figures climbing and decorating a multi-tier wedding cake",
+      "actuallyAI": true,
+      "explanation": "Minyatür figürlerin gölgeleri ve boyut oranları tutarsız, merdiven fiziği bozuk."
+    },
+    {
+      "id": 228,
+      "file": "ai_228.jpg",
+      "quality": 3,
+      "desc": "Nine-panel grid of same young Asian woman from different angles portrait",
+      "actuallyAI": true,
+      "explanation": "Dokuz karede yüz hatlarında ince farklar var, göz ve burun yapısı kareler arası değişiyor."
+    },
+    {
+      "id": 229,
+      "file": "ai_229.jpg",
+      "quality": 1,
+      "desc": "Photoshop screenshot with AI-generated Japanese girl in kimono and green canvas",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 230,
+      "file": "ai_230.jpg",
+      "quality": 1,
+      "desc": "Before-after collage of AI style transfer woman doing kung fu pose",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 231,
+      "file": "ai_231.jpg",
+      "quality": 1,
+      "desc": "ComfyUI node editor screenshot with Spider-Man figure and workflow connections",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 232,
+      "file": "ai_232.jpg",
+      "quality": 1,
+      "desc": "Browser screenshot of spline path control tool with file explorer open",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 233,
+      "file": "ai_233.jpg",
+      "quality": 1,
+      "desc": "ComfyUI dark interface screenshot showing complex node graph and Claude Code terminal",
+      "actuallyAI": false,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 234,
+      "file": "ai_234.jpg",
+      "quality": 1,
+      "desc": "Comparison collage of real woman photo and nine AI-generated face variations",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 235,
+      "file": "ai_235.jpg",
+      "quality": 5,
+      "desc": "Bearded man holding coffee mug on coastal cliff at golden sunset",
+      "actuallyAI": true,
+      "explanation": "Cilt dokusu aşırı pürüzsüz, sacın ışık geçişi ve kulağın arkası detaysız, gözlerde fazla parlaklık."
+    },
+    {
+      "id": 236,
+      "file": "ai_236.jpg",
+      "quality": 1,
+      "desc": "Three-panel comparison Original vs Flux Kontext vs GPT image beard editing",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 237,
+      "file": "ai_237.jpg",
+      "quality": 4,
+      "desc": "Woman in pink outfit sitting in glass display box pink studio background",
+      "actuallyAI": true,
+      "explanation": "Cam kutunun yansıma ve kırılma fiziği hatalı, parmaklarda ve ayak detaylarında bozukluk var."
+    },
+    {
+      "id": 238,
+      "file": "ai_238.jpg",
+      "quality": 1,
+      "desc": "FLUX.2 text overlay on abstract nature and flowing fabric background image",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 239,
+      "file": "ai_239.jpg",
+      "quality": 3,
+      "desc": "Blonde woman with crown holding sign reading i did it with 4GB VRAM",
+      "actuallyAI": true,
+      "explanation": "Yüz ve cilt aşırı pürüzsüz, parmak eklemleri belirsiz, diş yapısı fazla kusursuz ve tekdüze."
+    },
+    {
+      "id": 240,
+      "file": "ai_240.jpg",
+      "quality": 4,
+      "desc": "Pair of Puma sneakers on reflective dark surface with studio lighting",
+      "actuallyAI": true,
+      "explanation": "Ayakkabı logoları bulanık ve okunamaz, yansımadaki perspektif gerçek fizikle uyuşmuyor."
+    },
+    {
+      "id": 241,
+      "file": "ai_241.jpg",
+      "quality": 1,
+      "desc": "Before-after comparison strip of bread cheese and coffee mug AI generation",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 242,
+      "file": "ai_242.jpg",
+      "quality": 2,
+      "desc": "Multiple poses of 3D cartoon woman in white saree character turnaround sheet",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 243,
+      "file": "ai_243.jpg",
+      "quality": 1,
+      "desc": "Collage showing AI giant spider on street with input and output comparison",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 244,
+      "file": "ai_244.jpg",
+      "quality": 4,
+      "desc": "Gray cat wearing green Christmas sweater in front of decorated tree",
+      "actuallyAI": true,
+      "explanation": "Kedinin yüz simetrisi aşırı kusursuz, kazak desenleri vücuda yapışma şekli fiziksel değil."
+    },
+    {
+      "id": 245,
+      "file": "ai_245.jpg",
+      "quality": 3,
+      "desc": "Close-up of transparent high heel shoe with goldfish swimming inside platform",
+      "actuallyAI": true,
+      "explanation": "Ayak parmakları ve cam içindeki su fiziği gerçekçi değil, balık oranları tutarsız."
+    },
+    {
+      "id": 246,
+      "file": "ai_246.jpg",
+      "quality": 5,
+      "desc": "Young man in leather jacket at city square during evening golden hour",
+      "actuallyAI": true,
+      "explanation": "Cilt dokusu aşırı pürüzsüz, saç-alın sınırı kusursuz, arka plan bokeh deseninde tekrar eden patternler."
+    },
+    {
+      "id": 247,
+      "file": "ai_247.jpg",
+      "quality": 5,
+      "desc": "Snow-covered mountain landscape with pine trees and overcast winter sky",
+      "actuallyAI": true,
+      "explanation": "Ağaç siluetlerinde tekrar eden desen, kar dokusunda aşırı homojen geçişler, bulut yapısı yapay."
+    },
+    {
+      "id": 248,
+      "file": "ai_248.jpg",
+      "quality": 1,
+      "desc": "Four-panel GTA style art of blonde woman in bikini and hoodie",
+      "actuallyAI": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 249,
+      "file": "ai_249.jpg",
+      "quality": 5,
+      "desc": "Close-up portrait of young Asian woman with natural light soft smile",
+      "actuallyAI": true,
+      "explanation": "Cilt gözenekleri tekrar eden pattern, iris detayı aşırı simetrik, saç telleri yapışık ve plastik görünümlü."
+    }
+  ],
+  "real": [
+    {
+      "id": 1,
+      "file": "real_001.jpg",
+      "quality": 5,
+      "desc": "Deer standing in misty forest lake with towering evergreen trees",
+      "actuallyReal": true,
+      "explanation": "Suyun yuzeyindeki dogal yansimanin kusursuzlugu ve sisin organik dagilimiyla gercek oldugu anlasilir."
+    },
+    {
+      "id": 2,
+      "file": "real_002.jpg",
+      "quality": 5,
+      "desc": "Wildflower meadow under Milky Way galaxy with mountain backdrop",
+      "actuallyReal": true,
+      "explanation": "Ciceklerin uzun pozlama ile netligi ve samanyolunun dogal grenli yapisi gercek astrofotografi isaretleri."
+    },
+    {
+      "id": 3,
+      "file": "real_003.jpg",
+      "quality": 4,
+      "desc": "Tabby cat hiding between mattress layers in black and white photo",
+      "actuallyReal": true,
+      "explanation": "Kedinin dogal vucut pozisyonu ve kumasin gercekci kivrimi yapay zeka icin zor detaylar."
+    },
+    {
+      "id": 4,
+      "file": "real_004.jpg",
+      "quality": 5,
+      "desc": "Humpback whale breaching ocean surface during golden sunset light",
+      "actuallyReal": true,
+      "explanation": "Su damlalarinin gunes isiginda dogal sacinimi ve balinanin kas detayi gerceklik kaniti."
+    },
+    {
+      "id": 5,
+      "file": "real_005.jpg",
+      "quality": 4,
+      "desc": "Woman with dark artistic face paint and tattoos in dramatic lighting",
+      "actuallyReal": true,
+      "explanation": "Boyalarin deri uzerindeki duzensiz dagilimiyla dovme detaylari yapay zekada cok zor uretilir."
+    },
+    {
+      "id": 6,
+      "file": "real_006.jpg",
+      "quality": 5,
+      "desc": "Abandoned shipwreck on frozen ice under starry night sky at sunset",
+      "actuallyReal": true,
+      "explanation": "Pasli metalin detayli dokusu ve buzun isik kirma sekli fotografin gercekligini kanitlar."
+    },
+    {
+      "id": 7,
+      "file": "real_007.jpg",
+      "quality": 5,
+      "desc": "Steam locomotive crossing bridge over curved country road in autumn",
+      "actuallyReal": true,
+      "explanation": "Duman parcaciklarinin fiziksel davranisi ve yol isaretlerinin tutarliligi gercek fotograf kaniti."
+    },
+    {
+      "id": 8,
+      "file": "real_008.jpg",
+      "quality": 4,
+      "desc": "Concentric spiral light pattern of glowing dots in dark space",
+      "actuallyReal": true,
+      "explanation": "Isik noktalarinin fiziksel duzensizligi ve renk gecislerinin organik yapisi gerceklige isaret eder."
+    },
+    {
+      "id": 9,
+      "file": "real_009.jpg",
+      "quality": 5,
+      "desc": "Silhouette of couple with Christ the Redeemer statue at orange sunset",
+      "actuallyReal": true,
+      "explanation": "Film greninin dogal yapisi ve siluetlerin kenarindaki isik sacinimi analog fotograf ozelligidir."
+    },
+    {
+      "id": 10,
+      "file": "real_010.jpg",
+      "quality": 5,
+      "desc": "Mont Saint-Michel with winding water stream through green salt meadows",
+      "actuallyReal": true,
+      "explanation": "Gelgit kanallarinin dogal kivrimi ve yapinin mimari detaylari AI icin cok karmasiktir."
+    },
+    {
+      "id": 11,
+      "file": "real_011.jpg",
+      "quality": 5,
+      "desc": "Small church on snowy hilltop with footpath at golden hour sunset",
+      "actuallyReal": true,
+      "explanation": "Kardaki ayak izlerinin duzensiz deseni ve agac dallarinin ince detaylari gerceklik kaniti."
+    },
+    {
+      "id": 12,
+      "file": "real_012.jpg",
+      "quality": 5,
+      "desc": "Aerial view of Hatshepsut Temple carved into Egyptian cliff face",
+      "actuallyReal": true,
+      "explanation": "Kaya yuzeyindeki milyonlarca yillik erozyon detayi ve tapinak mimarisi kusursuz gerceklik."
+    },
+    {
+      "id": 13,
+      "file": "real_013.jpg",
+      "quality": 4,
+      "desc": "Stone bridge over stream in Edinburgh Dean Village with old buildings",
+      "actuallyReal": true,
+      "explanation": "Tas duvarlardaki yosun ve asinma izleri ile suyun dogal akisi gercek fotograf isareti."
+    },
+    {
+      "id": 14,
+      "file": "real_014.jpg",
+      "quality": 5,
+      "desc": "City buildings reflected in rain puddle on street at golden hour",
+      "actuallyReal": true,
+      "explanation": "Su birikintisindeki bozuk yansima ve asfaltin islak dokusu AI'nin zorlanaacagi detaylar."
+    },
+    {
+      "id": 15,
+      "file": "real_015.jpg",
+      "quality": 5,
+      "desc": "Massive golden wave curling near cliff face with backlit spray",
+      "actuallyReal": true,
+      "explanation": "Dalga kopugunun kaotik parcacik yapisi ve isik kirilmasi fizik kurallarina muthis uyumlu."
+    },
+    {
+      "id": 16,
+      "file": "real_016.jpg",
+      "quality": 5,
+      "desc": "Microscopic view of red blood cells clustered in blood vessel",
+      "actuallyReal": true,
+      "explanation": "Kan hucrelerinin mikroskopta gorunen dogal seklindeki kusursuz biyolojik detaylar AI'da cok zor."
+    },
+    {
+      "id": 17,
+      "file": "real_017.jpg",
+      "quality": 4,
+      "desc": "Pelican looking directly at camera from extremely close angle below",
+      "actuallyReal": true,
+      "explanation": "Gaga kenarindaki pul pul doku ve gozlerdeki dogal isik yansimasi gercek fotograf."
+    },
+    {
+      "id": 18,
+      "file": "real_018.jpg",
+      "quality": 5,
+      "desc": "Aerial four-season composite of single tree on farmland quarters",
+      "actuallyReal": true,
+      "explanation": "Dort mevsimin ayni agac uzerinde drone ile birlestirilmesi yaratici gercek fotograf teknigi."
+    },
+    {
+      "id": 19,
+      "file": "real_019.jpg",
+      "quality": 5,
+      "desc": "Abandoned rusty boat reflected in calm fjord water at sunset",
+      "actuallyReal": true,
+      "explanation": "Pasli metalin cok katmanli dokusu ve suyun kusursuz ayna yansimasi gercekligin kaniti."
+    },
+    {
+      "id": 20,
+      "file": "real_020.jpg",
+      "quality": 5,
+      "desc": "Crescent moon with airplane contrail crossing it in dark blue sky",
+      "actuallyReal": true,
+      "explanation": "Ay yuzeyindeki krater detaylari ve ucak izinin dogal perspektif daralmasi gercek fotograf."
+    },
+    {
+      "id": 21,
+      "file": "real_021.jpg",
+      "quality": 4,
+      "desc": "Abstract architectural detail of orange and blue striped modern building",
+      "actuallyReal": true,
+      "explanation": "Bina cephesindeki malzeme yansimalari ve geometrik duzensizlikler gercek mimari fotografi."
+    },
+    {
+      "id": 22,
+      "file": "real_022.jpg",
+      "quality": 5,
+      "desc": "Kingfisher bird diving headfirst into water with perfect reflection below",
+      "actuallyReal": true,
+      "explanation": "Yalicapkinin suda olusturdugu mikro dalgalar ve tuy detaylari mukemmel vahsi yasam fotografciligi."
+    },
+    {
+      "id": 23,
+      "file": "real_023.jpg",
+      "quality": 4,
+      "desc": "Abstract golden sunset reflection on water with thin plant stems",
+      "actuallyReal": true,
+      "explanation": "Bitki saplarinin sudaki coklu yansimalari ve altin isik gecisleri dogal soyutluk."
+    },
+    {
+      "id": 24,
+      "file": "real_024.jpg",
+      "quality": 5,
+      "desc": "Lone sailboat floating in dense fog with perfect mirror reflection",
+      "actuallyReal": true,
+      "explanation": "Sisin homojen olmayan dagilimiyla teknenin detayli yansimasi minimalist gercek fotograf sanati."
+    },
+    {
+      "id": 25,
+      "file": "real_025.jpg",
+      "quality": 5,
+      "desc": "Vivid red and green aurora borealis seen from airplane wing at night",
+      "actuallyReal": true,
+      "explanation": "Kanat ucundaki navigasyon isiginin lens flaresi ve aurora renk gecisleri gercek ucus fotografi."
+    },
+    {
+      "id": 26,
+      "file": "real_026.jpg",
+      "quality": 5,
+      "desc": "Young woman holding broom before old wooden church in dramatic sky",
+      "actuallyReal": true,
+      "explanation": "Sacin ruzgarda dogal hareketi ve ahsap kilisenin yipranmis dokusu gercek portre fotografi."
+    },
+    {
+      "id": 27,
+      "file": "real_027.jpg",
+      "quality": 5,
+      "desc": "Dramatic black and white fjord with towering cliffs and tiny sailboat",
+      "actuallyReal": true,
+      "explanation": "Kaya yuzeyinin katmanli erozyon detayi ve sisin daglar arasindaki dogal akisi gerceklik."
+    },
+    {
+      "id": 28,
+      "file": "real_028.jpg",
+      "quality": 5,
+      "desc": "Brick viaduct arches creating infinite tunnel perspective pattern",
+      "actuallyReal": true,
+      "explanation": "Tugla dokusundaki her satirdaki benzersiz asinma ve perspektif daralmasindaki tutarlilik gercek."
+    },
+    {
+      "id": 29,
+      "file": "real_029.jpg",
+      "quality": 5,
+      "desc": "Endless field of red incense sticks drying in fan-shaped bundles",
+      "actuallyReal": true,
+      "explanation": "Binlerce tuttsunun her birindeki farkli egriler ve isik yansimalari AI icin imkansiz detay."
+    },
+    {
+      "id": 30,
+      "file": "real_030.jpg",
+      "quality": 5,
+      "desc": "Italian hilltop village at night in rain with red umbrella figure",
+      "actuallyReal": true,
+      "explanation": "Yagmur damlalarinin isiklarda olustturdugu dogal bokeh ve islak taslarin yansimasi gercek."
+    },
+    {
+      "id": 31,
+      "file": "real_031.jpg",
+      "quality": 4,
+      "desc": "Red vintage railcar passing under stone bridge in lush green forest",
+      "actuallyReal": true,
+      "explanation": "Ray uzerindeki pas detaylari ve yesilligin dogal duzensizligi gercek tren fotografi."
+    },
+    {
+      "id": 32,
+      "file": "real_032.jpg",
+      "quality": 5,
+      "desc": "Extreme close-up of white bird eye with orange ring and blue iris",
+      "actuallyReal": true,
+      "explanation": "Goz halkasinddaki turuncu pulcuklarin duzensizligi ve iris katmanlarinin detayi gercek makro."
+    },
+    {
+      "id": 33,
+      "file": "real_033.jpg",
+      "quality": 5,
+      "desc": "Optical illusion of sinking building on grassy Paris hillside",
+      "actuallyReal": true,
+      "explanation": "Batan bina illlizyonu perspektif hilesiyle yapilmis, mimari ve cim detaylari tamamen gercek."
+    },
+    {
+      "id": 34,
+      "file": "real_034.jpg",
+      "quality": 5,
+      "desc": "Colosseum reflection in rain puddle among wet cobblestones at golden hour",
+      "actuallyReal": true,
+      "explanation": "Arinma taslaarindaki su birikintisinin bozuk yansimasi ve Kolezyum detayi gercek Roma fotografi."
+    },
+    {
+      "id": 35,
+      "file": "real_035.jpg",
+      "quality": 5,
+      "desc": "Powerful golden ocean wave curling with cliff silhouette in background",
+      "actuallyReal": true,
+      "explanation": "Dalga icerisindeki yesil isik gecisi ve kopugun kaotik yapisi fiziksel gerceklik kaniti."
+    },
+    {
+      "id": 36,
+      "file": "real_036.jpg",
+      "quality": 4,
+      "desc": "Seagulls flying around foggy suspension bridge over choppy sea water",
+      "actuallyReal": true,
+      "explanation": "Marttilarin farkli ucus acilari ve sisin kopru kullesindeki dagiliisi gercek an fotografi."
+    },
+    {
+      "id": 37,
+      "file": "real_037.jpg",
+      "quality": 5,
+      "desc": "Two silhouettes sitting under brilliant Milky Way in starry night sky",
+      "actuallyReal": true,
+      "explanation": "Yildizlardaki dogal renk farkliliklari ve ufuk cizgisinin silueti gercek astrofotografi."
+    },
+    {
+      "id": 38,
+      "file": "real_038.jpg",
+      "quality": 5,
+      "desc": "Person walking on path between towering ancient cedar trees in Japan",
+      "actuallyReal": true,
+      "explanation": "Sedir agaclarinin kabuk dokusundaki benzersiz catllaklar ve isik suzmesi gercek orman fotografi."
+    },
+    {
+      "id": 39,
+      "file": "real_039.jpg",
+      "quality": 4,
+      "desc": "Pink fireworks exploding over hilltop castle with crowd watching below",
+      "actuallyReal": true,
+      "explanation": "Kalabalikttaki rastgele insan pozisyonlari ve havai fisek parcaciklarinin dogal dagiliimi gercek."
+    },
+    {
+      "id": 40,
+      "file": "real_040.jpg",
+      "quality": 5,
+      "desc": "Emirates airplane flying directly in front of detailed half moon",
+      "actuallyReal": true,
+      "explanation": "Ay kraterlerinin hassas detayi ve ucaktaki Emirates yazisinin okunabillirligi telefoto lens kaniti."
+    },
+    {
+      "id": 41,
+      "file": "real_041.jpg",
+      "quality": 5,
+      "desc": "Mount Rainier at sunset with dramatic shadow beam splitting colorful sky",
+      "actuallyReal": true,
+      "explanation": "Dagin golgesinin bulutlara izdusumu nadir bir optik fenomen olup gercek dogal olaydir."
+    },
+    {
+      "id": 42,
+      "file": "real_042.jpg",
+      "quality": 3,
+      "desc": "Squirrel sitting on mossy tree branch in backlit warm sunlight",
+      "actuallyReal": true,
+      "explanation": "Sincabin tuylerindeki isik gecirgenliigi ve yosunun dogal deseni gercek hayvan fotografi."
+    },
+    {
+      "id": 43,
+      "file": "real_043.jpg",
+      "quality": 4,
+      "desc": "Iron railroad bridge interior with repeating geometric shadow patterns",
+      "actuallyReal": true,
+      "explanation": "Demir kirislerdeki farkli pas katmanlari ve golge desenlerinin tutarliligi gercek endustriyel foto."
+    },
+    {
+      "id": 44,
+      "file": "real_044.jpg",
+      "quality": 5,
+      "desc": "Ballet dancer posing in cave with dramatic beam of light from above",
+      "actuallyReal": true,
+      "explanation": "Isik huzmesindeki toz parcaciklarinin dogal dagiliimi ve kaya dokusunun detayi gercek sanat fotografi."
+    },
+    {
+      "id": 45,
+      "file": "real_045.jpg",
+      "quality": 5,
+      "desc": "Massive supercell thunderstorm cloud structure over green plains at sunset",
+      "actuallyReal": true,
+      "explanation": "Supercell bulutunun katmanli yapisii ve altindaki yagmur perdesi gercek firtina avcisi fotografi."
+    },
+    {
+      "id": 46,
+      "file": "real_046.jpg",
+      "quality": 4,
+      "desc": "Misty autumn forest path with sunbeams filtering through golden leaves",
+      "actuallyReal": true,
+      "explanation": "Isik huzmelerinin yapraklar arasindaki dogal kirilmasi ve patikanin organik yapisi gercek."
+    },
+    {
+      "id": 47,
+      "file": "real_047.jpg",
+      "quality": 5,
+      "desc": "Hamburg Speicherstadt warehouse district at vivid orange sunset with canal",
+      "actuallyReal": true,
+      "explanation": "Bulutlarin turuncu tonlarindaki gradyan ve sudaki yansima bozulmalari gercek sehir fotografi."
+    },
+    {
+      "id": 48,
+      "file": "real_048.jpg",
+      "quality": 5,
+      "desc": "Elephant walking through green grass with snow-capped Kilimanjaro behind clouds",
+      "actuallyReal": true,
+      "explanation": "Filin derisindeki kirisiklik detayi ve Kilimanjaro'nun bulut kusagi gercek safari fotografi."
+    },
+    {
+      "id": 49,
+      "file": "real_049.jpg",
+      "quality": 5,
+      "desc": "Siena cathedral illuminated at night with misty medieval streets below",
+      "actuallyReal": true,
+      "explanation": "Ortacag mimarisinin detayli tas isciiliigi ve gece sisindeki isik sacilimi gercek."
+    },
+    {
+      "id": 50,
+      "file": "real_050.jpg",
+      "quality": 5,
+      "desc": "Woman sitting alone in dark minimalist subway station black and white",
+      "actuallyReal": true,
+      "explanation": "Metalik sutunlardaki isik yansimasi gradyanlari ve perspektif cizgilerinin tutaarliligi gercek."
+    },
+    {
+      "id": 51,
+      "file": "real_051.jpg",
+      "quality": 4,
+      "desc": "Mount Rainier with alpine lake and evergreen forest panoramic view",
+      "actuallyReal": true,
+      "explanation": "Farkli mesafelerdeki agaclarin atmosferik perspektifle solmasi ve gol rengi gercek manzara."
+    },
+    {
+      "id": 52,
+      "file": "real_052.jpg",
+      "quality": 5,
+      "desc": "Tre Cime di Lavaredo peaks seen through natural rock arch cave frame",
+      "actuallyReal": true,
+      "explanation": "Kaya kemerinin dogal asinma dokusu ve uzaktaki zirvelerin atmosferik bulanikligi gercek."
+    },
+    {
+      "id": 53,
+      "file": "real_053.jpg",
+      "quality": 5,
+      "desc": "Dragon blood tree in Socotra Island framed between rocky foreground elements",
+      "actuallyReal": true,
+      "explanation": "Ejderha kani agacinin benzersiz semsiye formu ve Sokotra'nin kendine has kayalik yapisi gercek."
+    },
+    {
+      "id": 54,
+      "file": "real_054.jpg",
+      "quality": 5,
+      "desc": "Aerial view of vibrant red and gold autumn forest with mountain peaks",
+      "actuallyReal": true,
+      "explanation": "Her agacin farkli sonbahar renk tonuna sahip olmasi ve drone perspektifi gercek hava fotografi."
+    },
+    {
+      "id": 55,
+      "file": "real_055.jpg",
+      "quality": 5,
+      "desc": "Mount Fuji framed by red Japanese maple leaves in autumn season",
+      "actuallyReal": true,
+      "explanation": "Akca agac yapraklarinin dogal dallanma deseni ve Fuji'nin kar cizgisi gercek Japonya fotografi."
+    },
+    {
+      "id": 56,
+      "file": "real_056.jpg",
+      "quality": 5,
+      "desc": "Misty waterfall cascading through dark foggy forest with evergreen trees",
+      "actuallyReal": true,
+      "explanation": "Uzun pozlamanin suyun ipeksi akisini olusturmasi ve sisin organik dagiliimi gercek teknik."
+    },
+    {
+      "id": 57,
+      "file": "real_057.jpg",
+      "quality": 5,
+      "desc": "Golden autumn aspen forest with river and dramatic mountain peak aerial view",
+      "actuallyReal": true,
+      "explanation": "Kavak agaclarinin dogal kumelenmee deseni ve nehir yataginiin organik kivrimi gercek drone foto."
+    },
+    {
+      "id": 58,
+      "file": "real_058.jpg",
+      "quality": 5,
+      "desc": "Lightning bolt striking between canyon cliff walls under dramatic storm clouds",
+      "actuallyReal": true,
+      "explanation": "Yildirimin dallanma deseni ve kaya katmanlarindaki jeolojik cizgiler fiziksel gerceklik."
+    },
+    {
+      "id": 59,
+      "file": "real_059.jpg",
+      "quality": 5,
+      "desc": "Vivid green aurora borealis swirling above snow-capped mountain and sea",
+      "actuallyReal": true,
+      "explanation": "Kuzey isiginin perde seklindeki dalga yapisi ve karli dagin detayli dokusu gercek."
+    },
+    {
+      "id": 60,
+      "file": "real_060.jpg",
+      "quality": 5,
+      "desc": "Green aurora borealis over Kirkjufell mountain with stream leading toward peak",
+      "actuallyReal": true,
+      "explanation": "Kirkjufell'in taninabilir formu ve suyun aurora isigindaki yansimasi gercek Izlanda fotografi."
+    },
+    {
+      "id": 61,
+      "file": "real_061.jpg",
+      "quality": 5,
+      "desc": "Supercell thunderstorm with layered cloud structure over prairie at sunset",
+      "actuallyReal": true,
+      "explanation": "Mezosiklon bulut katmanlarinin spiral yapisi ve yagmur cekirdeginin altin isigi gercek."
+    },
+    {
+      "id": 62,
+      "file": "real_062.jpg",
+      "quality": 5,
+      "desc": "Studlagil basalt column canyon with turquoise river flowing between walls",
+      "actuallyReal": true,
+      "explanation": "Bazalt sutunlarinin geometrik ama dogal kirik deseni ve turkuaz su rengi gercek jeoloji."
+    },
+    {
+      "id": 63,
+      "file": "real_063.jpg",
+      "quality": 5,
+      "desc": "Pink and green aurora over snowy mountain with frozen creek and pines",
+      "actuallyReal": true,
+      "explanation": "Kuzey isiklarinin pembe-yesil renk gecisi ve buz kristallerinin parlldamasi gercek gece fotografi."
+    },
+    {
+      "id": 64,
+      "file": "real_064.jpg",
+      "quality": 5,
+      "desc": "Lone tree reflected in mountain pond with golden light hitting peak behind",
+      "actuallyReal": true,
+      "explanation": "Gol yuzeyindeki bozuk yansima ve dag yamacindaki isik-golge gecisleri gercek altin saat."
+    },
+    {
+      "id": 65,
+      "file": "real_065.jpg",
+      "quality": 5,
+      "desc": "Misty rolling hills with autumn trees emerging from fog layer at sunrise",
+      "actuallyReal": true,
+      "explanation": "Sis tabakasinin tepeler arasindaki dogal akmasi ve agaclarin farkli renk tonlari gercek."
+    },
+    {
+      "id": 66,
+      "file": "real_066.jpg",
+      "quality": 4,
+      "desc": "Colorful tidal rock pool with mountains and ocean in Lofoten Norway",
+      "actuallyReal": true,
+      "explanation": "Kayalardaki yosun ve mineral renk desenleri ile deniz suyunun berrakligi gercek Lofoten."
+    },
+    {
+      "id": 67,
+      "file": "real_067.jpg",
+      "quality": 4,
+      "desc": "Snowy mountain with golden autumn aspen trees in Colorado Rockies",
+      "actuallyReal": true,
+      "explanation": "Kar sinirindaki gecis ve kavak agaclarinin farkli sarilik tonlari gercek mevsim gecisi."
+    },
+    {
+      "id": 68,
+      "file": "real_068.jpg",
+      "quality": 4,
+      "desc": "Aerial view of winding stream through green alpine meadow with pine forest",
+      "actuallyReal": true,
+      "explanation": "Derenin dogal menderes kivrimlari ve agaclarin golge yonleri tutarli gercek drone fotografi."
+    },
+    {
+      "id": 69,
+      "file": "real_069.jpg",
+      "quality": 5,
+      "desc": "Hidden waterfall in dramatic mossy Icelandic canyon under stormy clouds",
+      "actuallyReal": true,
+      "explanation": "Yosunlu kaya dokusunun katmanlari ve selalenin ruzgarla savrulmasi gercek Izlanda kanyonu."
+    },
+    {
+      "id": 70,
+      "file": "real_070.jpg",
+      "quality": 4,
+      "desc": "Fjadrargljufur canyon in Iceland with moss-covered walls and turquoise river",
+      "actuallyReal": true,
+      "explanation": "Kanyon duvarlarindaki erozyon katmanlari ve nehir suyunun mineral rengi gercek jeolojik yapi."
+    },
+    {
+      "id": 71,
+      "file": "real_071.jpg",
+      "quality": 5,
+      "desc": "Layered mountain silhouettes at sunset with purple haze and orange sky",
+      "actuallyReal": true,
+      "explanation": "Her dag sirasinin atmosferik perspektifle kademeli solmasi ve renk gradyani gercek."
+    },
+    {
+      "id": 72,
+      "file": "real_072.jpg",
+      "quality": 5,
+      "desc": "Grand Canyon aerial view with Colorado River winding through red rock layers",
+      "actuallyReal": true,
+      "explanation": "Milyonlarca yillik kaya katmanlarinin renk gecisleri ve nehrin oyma deseni gercek."
+    },
+    {
+      "id": 73,
+      "file": "real_073.jpg",
+      "quality": 5,
+      "desc": "Dramatic sea stacks with birds flying near misty mountainous coastline",
+      "actuallyReal": true,
+      "explanation": "Kaya sivrisinin erozyon detayi ve kuslarin farkli ucus pozisyonlari gercek deniz fotografi."
+    },
+    {
+      "id": 74,
+      "file": "real_074.jpg",
+      "quality": 5,
+      "desc": "Fitz Roy mountain peaks at sunset with winding river in Patagonia valley",
+      "actuallyReal": true,
+      "explanation": "Fitz Roy'un taninabilir sivri zirvesi ve alpenglou isiginin kayalardaki yansimasi gercek."
+    },
+    {
+      "id": 75,
+      "file": "real_075.jpg",
+      "quality": 5,
+      "desc": "Snow-capped Mount Hood reflected in lake with rocks in foreground at sunset",
+      "actuallyReal": true,
+      "explanation": "Gol yuzeyindeki hafif dalgalarin yansimalari bozması ve kayalarin islak dokusu gercek."
+    },
+    {
+      "id": 76,
+      "file": "real_076.jpg",
+      "quality": 5,
+      "desc": "Seceda peaks in Dolomites with pine plants in foreground dramatic sunset",
+      "actuallyReal": true,
+      "explanation": "Dolomitlerin benzersiz kaya formasyonu ve on plandaki cam kozalaklarinin detayi gercek."
+    },
+    {
+      "id": 77,
+      "file": "real_077.jpg",
+      "quality": 5,
+      "desc": "Mount Rainier at sunset with lake and forest silhouette panoramic view",
+      "actuallyReal": true,
+      "explanation": "Atmosferik katmanlarin renk gecisi ve gol yuzeyindeki dag yansimasi gercek manzara."
+    },
+    {
+      "id": 78,
+      "file": "real_078.jpg",
+      "quality": 3,
+      "desc": "Fjadrargljufur canyon river flowing through moss-covered rocky walls Iceland",
+      "actuallyReal": true,
+      "explanation": "Kanyon duvarlarindaki yosun deseni ve suyun dogal akis yonu gercek Izlanda fotografi."
+    },
+    {
+      "id": 79,
+      "file": "real_079.jpg",
+      "quality": 5,
+      "desc": "Green moss-covered volcanic mountains in Iceland highlands dramatic light",
+      "actuallyReal": true,
+      "explanation": "Volkanik dagin yosunlu yamaclari ve bulut golgesinin dogal deseni gercek Izlanda dagi."
+    },
+    {
+      "id": 80,
+      "file": "real_080.jpg",
+      "quality": 5,
+      "desc": "Waterfall cascading over red autumn rocks with Fitz Roy peaks behind",
+      "actuallyReal": true,
+      "explanation": "Sonbahar renkli kayaliktaki selalenin kopuk detayi ve Fitz Roy zirveleri gercek Patagonya."
+    },
+    {
+      "id": 81,
+      "file": "real_081.jpg",
+      "quality": 4,
+      "desc": "Mountain panorama with turquoise alpine lake and storm clouds above peaks",
+      "actuallyReal": true,
+      "explanation": "Gol suyunun mineral kaynakli turkuaz rengi ve bulutlarin dag etrafindaki hareketi gercek."
+    },
+    {
+      "id": 82,
+      "file": "real_082.jpg",
+      "quality": 5,
+      "desc": "New Zealand mountain ridgeline with native plants and lake far below clouds",
+      "actuallyReal": true,
+      "explanation": "On plandaki yerli bitki detayi ve atmosferik bulut tabakasinin dag sirtina dayanmasi gercek."
+    },
+    {
+      "id": 83,
+      "file": "real_083.jpg",
+      "quality": 5,
+      "desc": "Drangarnir sea arch rock formation in Faroe Islands foggy seascape",
+      "actuallyReal": true,
+      "explanation": "Deniz kavsinin dogal erozyon seklindeki duzensizlikler ve sisin kayalardaki yogunlasmasi gercek."
+    },
+    {
+      "id": 84,
+      "file": "real_084.jpg",
+      "quality": 5,
+      "desc": "Birch tree trunks in snowy winter forest with misty foggy atmosphere",
+      "actuallyReal": true,
+      "explanation": "Huus agaclarinin kabuk desenindeki benzersiz siyah lekeler ve sisin organik dagiliimi gercek."
+    },
+    {
+      "id": 85,
+      "file": "real_085.jpg",
+      "quality": 5,
+      "desc": "Patagonian peaks framed by autumn lenga beech trees at golden hour",
+      "actuallyReal": true,
+      "explanation": "Lenga agaclarinin dallanma deseni ve buzul vadisindeki nehir yatagi gercek Patagonya fotografi."
+    },
+    {
+      "id": 86,
+      "file": "real_086.jpg",
+      "quality": 5,
+      "desc": "Misty mountain lake with fog, snowy peak, fallen log reflection in still water",
+      "actuallyReal": true,
+      "explanation": "Sisin daglar arasindaki dogal dagilimi ve kutuk uzerindeki isigin tutarsiz yansimasi gerceklige isaret ediyor."
+    },
+    {
+      "id": 87,
+      "file": "real_087.jpg",
+      "quality": 5,
+      "desc": "Dramatic sunset over jagged mountain peaks with red light on rocks, watermark visible",
+      "actuallyReal": true,
+      "explanation": "Kaya yuzeylerindeki dogal asimetrik isik yansimalari ve fotografcinin filigrani gercek bir cekimi kanitliyor."
+    },
+    {
+      "id": 88,
+      "file": "real_088.jpg",
+      "quality": 5,
+      "desc": "Vivid red-purple sunset over deep forested mountain valley with mist layers",
+      "actuallyReal": true,
+      "explanation": "Katmanli sis ve bulutlardaki dogal renk gecisleri bu manzaranin gercek oldugunu gosteriyor."
+    },
+    {
+      "id": 89,
+      "file": "real_089.jpg",
+      "quality": 5,
+      "desc": "Yellow globe flowers in alpine meadow with dramatic cloudy Dolomites peak behind",
+      "actuallyReal": true,
+      "explanation": "Ciceklerdeki yagmur damlalari ve yapraklarin dogal duzensizligi AI'nin uretmekte zorlanacagi detaylar."
+    },
+    {
+      "id": 90,
+      "file": "real_090.jpg",
+      "quality": 5,
+      "desc": "Dolomites jagged peaks at golden hour with rainbow and yellow wildflowers foreground",
+      "actuallyReal": true,
+      "explanation": "Kaya dokularindaki mikro detaylar, soluk gokkusagi ve ciceklerin rastgele dizilimi tamamen dogal."
+    },
+    {
+      "id": 91,
+      "file": "real_091.jpg",
+      "quality": 5,
+      "desc": "Mount Rainier at sunset with layered mountain ridges and warm golden light",
+      "actuallyReal": true,
+      "explanation": "Katmanli dag siluetlerindeki atmosferik perspektif ve dogal isik gecisleri gerceklik kaniti."
+    },
+    {
+      "id": 92,
+      "file": "real_092.jpg",
+      "quality": 5,
+      "desc": "Autumn alpine scene with red berries, mountain lake, and dramatic cloudy peaks",
+      "actuallyReal": true,
+      "explanation": "On plandaki meyvelerin dogal bokeh'i ve golet yansimalarindaki tutarsizliklar gercek fotograf isareti."
+    },
+    {
+      "id": 93,
+      "file": "real_093.jpg",
+      "quality": 4,
+      "desc": "Turquoise river flowing through autumn forest with misty mountains in Japan",
+      "actuallyReal": true,
+      "explanation": "Suyun turkuaz rengi, sonbahar yapraklari ve sisin dogal dagilimi gercek bir Kamikochi cekimi."
+    },
+    {
+      "id": 94,
+      "file": "real_094.jpg",
+      "quality": 5,
+      "desc": "Fjadrargljufur canyon in Iceland with mossy cliffs and winding river below",
+      "actuallyReal": true,
+      "explanation": "Kaya yuzeylerindeki yosun dokusunun duzensiz dagilimi ve kanyon geometrisi dogal olusumu gosteriyor."
+    },
+    {
+      "id": 95,
+      "file": "real_095.jpg",
+      "quality": 3,
+      "desc": "Forest waterfall cascading through misty evergreen trees with autumn foliage",
+      "actuallyReal": true,
+      "explanation": "Suyun dogal hareket bulanikligi ve orman detaylari gercek bir uzun pozlama cekimi."
+    },
+    {
+      "id": 96,
+      "file": "real_096.jpg",
+      "quality": 5,
+      "desc": "Aerial view of snow-capped peaks emerging through cloud sea at sunset, watermarked",
+      "actuallyReal": true,
+      "explanation": "Bulut denizinin organik dokular olusturmasi ve dag zirvelerindeki kar desenleri tamamen dogal."
+    },
+    {
+      "id": 97,
+      "file": "real_097.jpg",
+      "quality": 4,
+      "desc": "Alpine wildflower meadow with colorful blooms and rugged mountain backdrop",
+      "actuallyReal": true,
+      "explanation": "Yuzlerce farkli cicek turununbrastgele dagilimi AI'nin zorlukla uretebilecegi bir karmasiklik."
+    },
+    {
+      "id": 98,
+      "file": "real_098.jpg",
+      "quality": 5,
+      "desc": "Torres del Paine with perfect mirror reflection in lake, red autumn bushes foreground",
+      "actuallyReal": true,
+      "explanation": "Gol yuzeyindeki mukemmel yansima ve sonbahar caliliklarin dogal renk varyasyonlari gerceklik kaniti."
+    },
+    {
+      "id": 99,
+      "file": "real_099.jpg",
+      "quality": 5,
+      "desc": "Lone Wanaka tree reflected in calm water with dramatic cloud-streaked sky",
+      "actuallyReal": true,
+      "explanation": "Unluu Wanaka agaci, sudaki tas detaylari ve bulutlarin organik desenleri gercek fotograf."
+    },
+    {
+      "id": 100,
+      "file": "real_100.jpg",
+      "quality": 5,
+      "desc": "Dramatic Andean glacier valley with clouds, snow peaks, and turquoise lake below",
+      "actuallyReal": true,
+      "explanation": "Buzul vadisindeki erozyon izleri ve bulutlarin daglar arasindaki dogal akisi gerceklige isaret."
+    },
+    {
+      "id": 101,
+      "file": "real_101.jpg",
+      "quality": 3,
+      "desc": "Ratatouille-style sliced vegetables arranged in spiral pattern in blue baking dish",
+      "actuallyReal": true,
+      "explanation": "Sebzelerin hafif duzensiz dizilimi ve kenar kivirilmalari el yapimi oldugunu gosteriyor."
+    },
+    {
+      "id": 102,
+      "file": "real_102.jpg",
+      "quality": 4,
+      "desc": "Large Filipino food platter with kebabs, spring rolls, noodles, mango, and dipping sauce",
+      "actuallyReal": true,
+      "explanation": "Yemeklerin dogal parlaklik farklari ve tabaktaki rastgele yerlesim gercek bir sofra duzeni."
+    },
+    {
+      "id": 103,
+      "file": "real_103.jpg",
+      "quality": 4,
+      "desc": "Sliced braided stuffed bread with tomato soup on wooden cutting board",
+      "actuallyReal": true,
+      "explanation": "Ekmegin ic dokusundaki duzensiz hava kabarciklari ve peynir erimesi tamamen dogal gorunuyor."
+    },
+    {
+      "id": 104,
+      "file": "real_104.jpg",
+      "quality": 3,
+      "desc": "Rigatoni pasta with creamy sauce and toasted bread slices on white plate",
+      "actuallyReal": true,
+      "explanation": "Makarna parcalarindaki sosun duzensiz dagilimi ve ekmek kenarlarinin yanigi gercek."
+    },
+    {
+      "id": 105,
+      "file": "real_105.jpg",
+      "quality": 4,
+      "desc": "Rainbow sprinkle-covered layer cake with a slice cut out showing colorful interior",
+      "actuallyReal": true,
+      "explanation": "Pasta katmanlarindaki hafif egrilikler ve serpmelerin rastgele dagilimi el yapimi oldugunu kanitliyor."
+    },
+    {
+      "id": 106,
+      "file": "real_106.jpg",
+      "quality": 3,
+      "desc": "Pan-fried dumplings with chili oil and green onions in white bowl",
+      "actuallyReal": true,
+      "explanation": "Mantilarin farkli kizarma tonlari ve sosun dogal dagilimi gercek bir yemek fotosu."
+    },
+    {
+      "id": 107,
+      "file": "real_107.jpg",
+      "quality": 4,
+      "desc": "Sliced medium-rare steak with herb butter sauce and seasoned fries on plate",
+      "actuallyReal": true,
+      "explanation": "Etin ic pembeligindeki dogal renk gecisleri ve patates kizartmalarinin duzensizligi gerceklik kaniti."
+    },
+    {
+      "id": 108,
+      "file": "real_108.jpg",
+      "quality": 3,
+      "desc": "Glazed BBQ burnt ends piled on white rectangular plate on wooden board",
+      "actuallyReal": true,
+      "explanation": "Et parcalarinin farkli boyutlari ve sos kaplamasindaki dogal tutarsizlik gercek gorunuyor."
+    },
+    {
+      "id": 109,
+      "file": "real_109.jpg",
+      "quality": 4,
+      "desc": "Seared duck breast sliced over creamy risotto on white plate, top-down view",
+      "actuallyReal": true,
+      "explanation": "Ordek dilimlerinin farkli kalinliklari ve risottonun dogal kremsi dokusu gercek bir yemek."
+    },
+    {
+      "id": 110,
+      "file": "real_110.jpg",
+      "quality": 4,
+      "desc": "Hasselback potatoes with herbs and spices in decorative floral ceramic bowl",
+      "actuallyReal": true,
+      "explanation": "Patateslerdeki farkli acilma dereceleri ve baharatlarin rastgele dagilimi gercek mutfak isi."
+    },
+    {
+      "id": 111,
+      "file": "real_111.jpg",
+      "quality": 3,
+      "desc": "Two bowls of ramen with crispy chicken, soft-boiled eggs, and bok choy",
+      "actuallyReal": true,
+      "explanation": "Iki kasenin birbirinden farkli sunumu ve yumurtalarin dogal kesimleri gercek yemek."
+    },
+    {
+      "id": 112,
+      "file": "real_112.jpg",
+      "quality": 3,
+      "desc": "Sliced smoked beef brisket with dark bark crust on wooden cutting board",
+      "actuallyReal": true,
+      "explanation": "Etin ic rengindeki duman halkasi ve kabugun duzensiz dokusu gercek fume et gostergesi."
+    },
+    {
+      "id": 113,
+      "file": "real_113.jpg",
+      "quality": 5,
+      "desc": "Tall cylindrical cake decorated as Van Gogh's Starry Night painting, incredible detail",
+      "actuallyReal": true,
+      "explanation": "Kremadaki firca darbeleri ve Van Gogh detaylarindaki el yapimi kusurlar muhteseml bir gercek pasta."
+    },
+    {
+      "id": 114,
+      "file": "real_114.jpg",
+      "quality": 3,
+      "desc": "Large sushi platter with various rolls, sashimi, and flower garnish in takeout tray",
+      "actuallyReal": true,
+      "explanation": "Sushi parcalarinin farkli boyutlari ve balik renklerindeki dogal varyasyon gercek."
+    },
+    {
+      "id": 115,
+      "file": "real_115.jpg",
+      "quality": 3,
+      "desc": "Mexican birria tacos with rice, beans, and salsa on dark plate",
+      "actuallyReal": true,
+      "explanation": "Tacolarin farkli kizarma tonlari ve iceriklerin dogal tasmalari gercek yemek fotosu."
+    },
+    {
+      "id": 116,
+      "file": "real_116.jpg",
+      "quality": 3,
+      "desc": "Stacked Italian sandwich with pesto, ham, and cheese in restaurant setting",
+      "actuallyReal": true,
+      "explanation": "Sandvicin dogal daginiykligi ve malzemelerin rastgele tasmasi gercek bir restoran yemegi."
+    },
+    {
+      "id": 117,
+      "file": "real_117.jpg",
+      "quality": 3,
+      "desc": "Slice of rainbow layer cake with six colorful layers and white frosting",
+      "actuallyReal": true,
+      "explanation": "Katmanlardaki hafif egrilikler ve kremanin duzensiz dagilimi ev yapimi pasta gostergesi."
+    },
+    {
+      "id": 118,
+      "file": "real_118.jpg",
+      "quality": 5,
+      "desc": "Artfully plated spicy ramen bowl with soft egg, crispy topping, and green onions",
+      "actuallyReal": true,
+      "explanation": "Sosun yuzeydeki organik desenleri ve malzemelerin dogal yerlesimi profesyonel yemek fotografi."
+    },
+    {
+      "id": 119,
+      "file": "real_119.jpg",
+      "quality": 3,
+      "desc": "Creamy shell pasta with basil and black pepper in white bowl, warm lighting",
+      "actuallyReal": true,
+      "explanation": "Kabuk makarnalarin farkli boyutlari ve sosun dogal yapiskanligi gercek ev yemegi."
+    },
+    {
+      "id": 120,
+      "file": "real_120.jpg",
+      "quality": 3,
+      "desc": "Crispy fried chicken tenders with honey mustard sauce on white paper tray",
+      "actuallyReal": true,
+      "explanation": "Tavuklarin duzensiz kaplama dokusu ve sosun dogal akisi gercek bir sokak yemegi."
+    },
+    {
+      "id": 121,
+      "file": "real_121.jpg",
+      "quality": 4,
+      "desc": "Beef brisket ramen bowl with greens, chili oil in decorative blue-white bowl",
+      "actuallyReal": true,
+      "explanation": "Etin dogal lifli dokusu ve kasedeki yemek kompozisyonunun duzensizligi gerceklik kaniti."
+    },
+    {
+      "id": 122,
+      "file": "real_122.jpg",
+      "quality": 5,
+      "desc": "Geometric spiral-patterned mousse cake with gold accents, stunning pastry art",
+      "actuallyReal": true,
+      "explanation": "Desenin neredeyse mukemmel ama hafif asimetrik olmas gercek bir pastaci ustaligi gosteriyor."
+    },
+    {
+      "id": 123,
+      "file": "real_123.jpg",
+      "quality": 3,
+      "desc": "Pile of dark glazed BBQ burnt ends on white oval platter outdoors",
+      "actuallyReal": true,
+      "explanation": "Et parcalarinin farkli boyut ve sekilleri ile sosun dogal dagilimi gercek mangal urunu."
+    },
+    {
+      "id": 124,
+      "file": "real_124.jpg",
+      "quality": 5,
+      "desc": "Stack of pistachio chocolate chip cookies with melting chocolate, professional food photo",
+      "actuallyReal": true,
+      "explanation": "Kurabiye kirilma yuzeylerindeki dogal doku ve eriyen cikolatanin organik akisi profesyonel cekim."
+    },
+    {
+      "id": 125,
+      "file": "real_125.jpg",
+      "quality": 3,
+      "desc": "Garlic butter lobster tails with herbs on white serving platter",
+      "actuallyReal": true,
+      "explanation": "Istakoz kabuklarinin dogal renk varyasyonu ve terbiye dagilimindaki duzensizlik gercek."
+    },
+    {
+      "id": 126,
+      "file": "real_126.jpg",
+      "quality": 4,
+      "desc": "Wicked-themed split cake with pink Glinda and green-black Elphaba halves",
+      "actuallyReal": true,
+      "explanation": "Pasta dekorasyonundaki el yapimi detaylar ve renk gecislerindeki kusurlar gercek pasacilik."
+    },
+    {
+      "id": 127,
+      "file": "real_127.jpg",
+      "quality": 3,
+      "desc": "Steamed dumplings arranged in circle on bamboo tray with chili dipping sauce",
+      "actuallyReal": true,
+      "explanation": "Mantilarin farkli kivrilimlari ve buharda pisme izleri gercek el yapimi yemek."
+    },
+    {
+      "id": 128,
+      "file": "real_128.jpg",
+      "quality": 3,
+      "desc": "Crispy breaded fried shrimp with lemon wedges and dipping sauce on plate",
+      "actuallyReal": true,
+      "explanation": "Karideslerin farkli boyutlari ve kaplama dokusundaki rastgelelik gercek bir yemek."
+    },
+    {
+      "id": 129,
+      "file": "real_129.jpg",
+      "quality": 3,
+      "desc": "BBQ glazed chicken breast with beans and sauteed cabbage on white plate",
+      "actuallyReal": true,
+      "explanation": "Tavugun kizarma desenindeki dogal duzensizlik ve garniturdeki varyasyon gercek."
+    },
+    {
+      "id": 130,
+      "file": "real_130.jpg",
+      "quality": 4,
+      "desc": "Perfect cheesecake slice with golden crust and powdered sugar, whole cake behind",
+      "actuallyReal": true,
+      "explanation": "Cheesecake'in kesit yuzeyindeki puruzszluk ve kabuk rengindeki gradyan dogal pisirme sonucu."
+    },
+    {
+      "id": 131,
+      "file": "real_131.jpg",
+      "quality": 5,
+      "desc": "Stunning aerial view of Manhattan with Central Park, rivers, and dense skyscrapers",
+      "actuallyReal": true,
+      "explanation": "Binlerce binanin benzersiz golge ve yansimalari ile Central Park detaylari gercek hava fotografi."
+    },
+    {
+      "id": 132,
+      "file": "real_132.jpg",
+      "quality": 5,
+      "desc": "Fighter jet on runway with grand Indian palace in background at dramatic sunset",
+      "actuallyReal": true,
+      "explanation": "Savas ucaginin metalik yansimalari ve sarayin mimari detaylari ile dramatik gokyuzu gercek cekim."
+    },
+    {
+      "id": 133,
+      "file": "real_133.jpg",
+      "quality": 4,
+      "desc": "Aerial night cityscape with millions of lights and downtown skyline in distance",
+      "actuallyReal": true,
+      "explanation": "Sehir isikalarinin dogal dagilimi ve uzaktaki siluetin atmosferik perspektifi gercek gece cekimi."
+    },
+    {
+      "id": 134,
+      "file": "real_134.jpg",
+      "quality": 5,
+      "desc": "City train crossing bridge in rain with sunlight breaking through, golden hour magic",
+      "actuallyReal": true,
+      "explanation": "Yagmur damlalarinin gunes isiginda parlmasi ve trendeki yansimalar dogal bir an yakalamisr."
+    },
+    {
+      "id": 135,
+      "file": "real_135.jpg",
+      "quality": 5,
+      "desc": "Green vine-covered buildings creating tunnel over city street, urban jungle aesthetic",
+      "actuallyReal": true,
+      "explanation": "Sarmasiklarin organik buyume desenleri ve trafikteki arac cesitliligi gercek sehir fotografi."
+    },
+    {
+      "id": 136,
+      "file": "real_136.jpg",
+      "quality": 4,
+      "desc": "Chateau Frontenac in Quebec City at dusk with street-level historic buildings below",
+      "actuallyReal": true,
+      "explanation": "Binanin mimari detaylari ve sokak aydinlatmasinin dogal sicak tonu gercek bir alacakaranlik cekimi."
+    },
+    {
+      "id": 137,
+      "file": "real_137.jpg",
+      "quality": 5,
+      "desc": "Blood moon perfectly framed in modern skyscraper's architectural opening at night",
+      "actuallyReal": true,
+      "explanation": "Kan ayin binanin bosloguna mukemmel yerlesimi ve LED isiklarin yansimalari gercek astronomi fotografi."
+    },
+    {
+      "id": 138,
+      "file": "real_138.jpg",
+      "quality": 4,
+      "desc": "San Francisco hillside homes with Golden Gate Bridge visible in background",
+      "actuallyReal": true,
+      "explanation": "Evlerin farkli mimari stilleri ve agaclarin dogal golgeleri ile kopru detayi gercek manzara."
+    },
+    {
+      "id": 139,
+      "file": "real_139.jpg",
+      "quality": 5,
+      "desc": "Japanese train crossing at pink sunset with pedestrians waiting, Tokyo urban scene",
+      "actuallyReal": true,
+      "explanation": "Elektrik kablolarinin karmasik oruntsu, Japonce tabelalar ve insanlarin dogal pozlari gercek sokak fotografi."
+    },
+    {
+      "id": 140,
+      "file": "real_140.jpg",
+      "quality": 3,
+      "desc": "Chinese city hillside view with colorful houses, modern skyline behind, watermarked",
+      "actuallyReal": true,
+      "explanation": "Cin'e ozgu mimari ve sosyal medya filigrani ile sehir manzarasi gercek bir fotograf."
+    },
+    {
+      "id": 141,
+      "file": "real_141.jpg",
+      "quality": 4,
+      "desc": "Vintage 1980s Times Square photo with old billboards, yellow cabs, and pedestrians",
+      "actuallyReal": true,
+      "explanation": "Film greni, donem reklam panolari ve eski model arabalar 1980'lerin gercek bir fotografi."
+    },
+    {
+      "id": 142,
+      "file": "real_142.jpg",
+      "quality": 4,
+      "desc": "Colorful floating houseboats on canal with city skyline in background, sunny day",
+      "actuallyReal": true,
+      "explanation": "Yzen evlerin farkli renk ve stilleri ile sudaki dogal yansimalari gercek bir marina goruntusu."
+    },
+    {
+      "id": 143,
+      "file": "real_143.jpg",
+      "quality": 5,
+      "desc": "Snow-covered mountain towering over illuminated city at night, dramatic scale contrast",
+      "actuallyReal": true,
+      "explanation": "Dagin devasa olcegi, sehir isiklarinin dogal dagalimi ve kar dokusundaki detaylar gercek gece cekimi."
+    },
+    {
+      "id": 144,
+      "file": "real_144.jpg",
+      "quality": 5,
+      "desc": "Colorful basketball court squeezed between Parisian apartment buildings, aerial view",
+      "actuallyReal": true,
+      "explanation": "Pigalle basketbol sahasinin benzersiz renkleri ve cevredeki klasik Paris mimarisi gercek mekan."
+    },
+    {
+      "id": 145,
+      "file": "real_145.jpg",
+      "quality": 3,
+      "desc": "Oxford street comparison: 1810 painting on top vs 2025 photo on bottom, collage",
+      "actuallyReal": true,
+      "explanation": "Iki farkli donem goruntusu birlestirilmis; alt kisim gercek modern fotograf, ust kisim tablo."
+    },
+    {
+      "id": 146,
+      "file": "real_146.jpg",
+      "quality": 4,
+      "desc": "Aerial view of snow-covered colorful Nordic town with frosted buildings and rooftops",
+      "actuallyReal": true,
+      "explanation": "Catilardaki karin dogal birikmesi ve renkli binalarin farkli tonlari gercek bir kis manzarasi."
+    },
+    {
+      "id": 147,
+      "file": "real_147.jpg",
+      "quality": 5,
+      "desc": "Himeji Castle emerging from morning fog at end of long city avenue with traffic",
+      "actuallyReal": true,
+      "explanation": "Sisin icinden beliren kalenin dramatik gorunumu ve sokakteki trafik detaylari gercek Japonya."
+    },
+    {
+      "id": 148,
+      "file": "real_148.jpg",
+      "quality": 5,
+      "desc": "Fenghuang ancient town in China with traditional buildings, bridge, and boat on river",
+      "actuallyReal": true,
+      "explanation": "Geleneksel Cin mimarisinin detaylari, nehirdeki tekne ve binalarin yipranmisi gercek tarihi mekan."
+    },
+    {
+      "id": 149,
+      "file": "real_149.jpg",
+      "quality": 4,
+      "desc": "Tree-lined brownstone street in New York at dusk with warm window lights",
+      "actuallyReal": true,
+      "explanation": "Agac yapraklarinin dogal dokusu ve pencerelerdeki farkli aydinlatma tonlari gercek sehir goruntusu."
+    },
+    {
+      "id": 150,
+      "file": "real_150.jpg",
+      "quality": 3,
+      "desc": "Aerial view of Indian city with cricket stadium, green hills, and scattered buildings",
+      "actuallyReal": true,
+      "explanation": "Stadyum ve sehir yapilarinin dogal dagalimi ile bulutlarin organik sekilleri gercek hava cekimi."
+    },
+    {
+      "id": 151,
+      "file": "real_151.jpg",
+      "quality": 5,
+      "desc": "Mumbai skyline at dramatic orange-purple sunset with illuminated skyscrapers",
+      "actuallyReal": true,
+      "explanation": "Gokdelenlerin farkli isik tonlari ve gokyuzundeki dramatik renk gecisleri gercek sehir fotografi."
+    },
+    {
+      "id": 152,
+      "file": "real_152.jpg",
+      "quality": 5,
+      "desc": "Dense row of identical British Victorian houses at dusk, aerial view showing pattern",
+      "actuallyReal": true,
+      "explanation": "Evlerin tekrarli ama mikro farklarla dolu deseni ve pencere isiklari gercek mimari fotografi."
+    },
+    {
+      "id": 153,
+      "file": "real_153.jpg",
+      "quality": 4,
+      "desc": "Aerial view of London suburban houses with city skyline in golden hour distance",
+      "actuallyReal": true,
+      "explanation": "Binalarin farkli cati yapilari ve uzaktaki sehir silluetinin atmosferik perspektifi gercek."
+    },
+    {
+      "id": 154,
+      "file": "real_154.jpg",
+      "quality": 5,
+      "desc": "Aerial view of Paris Ile de la Cite with Notre-Dame, Seine River, and bridges",
+      "actuallyReal": true,
+      "explanation": "Paris'in ikonik yapilari, kopruler ve Seine nehrinin detayli hava goruntusu gercek fotograf."
+    },
+    {
+      "id": 155,
+      "file": "real_155.jpg",
+      "quality": 5,
+      "desc": "Vertigo-inducing top-down view of Hong Kong apartment complex with tennis courts",
+      "actuallyReal": true,
+      "explanation": "Birnalarin radyal perspektifi ve avludaki tenis kortunun detaylari gercek Hong Kong mimarisi."
+    },
+    {
+      "id": 156,
+      "file": "real_156.jpg",
+      "quality": 3,
+      "desc": "Japanese coastal town street leading to turquoise ocean with power lines and traffic",
+      "actuallyReal": true,
+      "explanation": "Elektrik direkleri, trafik isiklari ve okyanus renginin dogal gecisi gercek Okinawa goruntusu."
+    },
+    {
+      "id": 157,
+      "file": "real_157.jpg",
+      "quality": 4,
+      "desc": "Aerial view of Segovia with Roman aqueduct and cathedral in cloudy weather",
+      "actuallyReal": true,
+      "explanation": "Roma su kemerinin tarihi dokusa ve sehrin organik yol agii gercek bir hava fotografi."
+    },
+    {
+      "id": 158,
+      "file": "real_158.jpg",
+      "quality": 3,
+      "desc": "Aerial view of riverfront sports complex with pools and courts in Indian city",
+      "actuallyReal": true,
+      "explanation": "Spor tesislerinin ve nehrin dogal gorunumu ile sehir yapilasmasii gercek drone cekimi."
+    },
+    {
+      "id": 159,
+      "file": "real_159.jpg",
+      "quality": 3,
+      "desc": "Aerial view of AT&T Stadium and Globe Life Field in Arlington, Texas at sunset",
+      "actuallyReal": true,
+      "explanation": "Iki stadyumun mimari detaylari ve otoparklardaki arac yogunlugu gercek hava fotografi."
+    },
+    {
+      "id": 160,
+      "file": "real_160.jpg",
+      "quality": 5,
+      "desc": "Colorful hillside buildings covered in snow and frost among white frozen trees",
+      "actuallyReal": true,
+      "explanation": "Karlii agaclarin dogal buzlanma desenleri ve renkli binalarin kontarsti muhtesem gercek kis cekimi."
+    },
+    {
+      "id": 161,
+      "file": "real_161.jpg",
+      "quality": 3,
+      "desc": "Close-up of golden retriever's face looking at camera with gentle sad expression",
+      "actuallyReal": true,
+      "explanation": "Kopegin burnundaki dogal doku ve gozlerindeki isik yansimalari gercek hayvan portresi."
+    },
+    {
+      "id": 162,
+      "file": "real_162.jpg",
+      "quality": 3,
+      "desc": "Smiling young woman holding tabby kitten in store, casual phone photo",
+      "actuallyReal": true,
+      "explanation": "Kedinin dogal tuyu ve kadinin samimi gulumsemesi tipik bir telefon selfiesi."
+    },
+    {
+      "id": 163,
+      "file": "real_163.jpg",
+      "quality": 4,
+      "desc": "Chocolate lab and tiny black kitten sharing pet bed, looking at camera together",
+      "actuallyReal": true,
+      "explanation": "Kedinin gozlerindeki farkli isik yansimalari ve kopegin dogal ifadesi gercek sevimli an."
+    },
+    {
+      "id": 164,
+      "file": "real_164.jpg",
+      "quality": 5,
+      "desc": "Cat in yellow life vest sleeping in kayak with glacier and turquoise lake behind",
+      "actuallyReal": true,
+      "explanation": "Buzulun dogal dokusu, kedinin rahat uyku pozu ve kayak detaylari inanilmaz gercek macera fotografi."
+    },
+    {
+      "id": 165,
+      "file": "real_165.jpg",
+      "quality": 3,
+      "desc": "Two gray fluffy cats cuddling together, mother and kitten portrait",
+      "actuallyReal": true,
+      "explanation": "Kedilerin tuy dokusundeki dogal karisiklik ve goz ifadeleri gercek ev hayvani fotografi."
+    },
+    {
+      "id": 166,
+      "file": "real_166.jpg",
+      "quality": 3,
+      "desc": "Man with glasses carrying pit bull in backpack on subway train, selfie style",
+      "actuallyReal": true,
+      "explanation": "Metro ici reklam yazilari ve kopegin dogal merakli bakisi gercek bir gunluk yasam ani."
+    },
+    {
+      "id": 167,
+      "file": "real_167.jpg",
+      "quality": 4,
+      "desc": "Fluffy Persian cat sleeping on lap between legs, adorable peaceful expression",
+      "actuallyReal": true,
+      "explanation": "Kedinin tulyerinin dogal daginiikligi ve pati detaylarindaki gercekcilik AI'nin zorlancagi seviye."
+    },
+    {
+      "id": 168,
+      "file": "real_168.jpg",
+      "quality": 4,
+      "desc": "Black dog and black cat cuddled together on gray couch, perfect color matching",
+      "actuallyReal": true,
+      "explanation": "Iki hayvanin ayni siyah tonundaki farkli dokular ve gozlerindeki farkli yansimalar gercek."
+    },
+    {
+      "id": 169,
+      "file": "real_169.jpg",
+      "quality": 4,
+      "desc": "Happy dog appearing to wave with both paws up on mountain hiking trail",
+      "actuallyReal": true,
+      "explanation": "Kopegin dogal hareket ani, arka plandaki orman ve tasma detaylari gercek yuruyus fotografi."
+    },
+    {
+      "id": 170,
+      "file": "real_170.jpg",
+      "quality": 3,
+      "desc": "White cat in blue sweater lying next to keyboard on desk, funny casual photo",
+      "actuallyReal": true,
+      "explanation": "Kedinin rahat pozu, klavye ve masa uzerindeki daginiik esyalar tipik gercek ev fotografi."
+    },
+    {
+      "id": 171,
+      "file": "real_171.jpg",
+      "quality": 2,
+      "desc": "Photo of a framed dog picture on wall, phone camera watermark visible",
+      "actuallyReal": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 172,
+      "file": "real_172.jpg",
+      "quality": 3,
+      "desc": "Tiny hummingbird perched on a string light bulb near textured ceiling",
+      "actuallyReal": true,
+      "explanation": "Sinek kusu ampulun ustune konmus, bu kadar kucuk detay ve dogal poz AI ile zor elde edilir."
+    },
+    {
+      "id": 173,
+      "file": "real_173.jpg",
+      "quality": 3,
+      "desc": "White mother cat nursing several newborn kittens in a box with food",
+      "actuallyReal": true,
+      "explanation": "Anne kedinin yorgun bakisi ve yavruların dogal pozisyonu gercek anne-yavru anini yansıtıyor."
+    },
+    {
+      "id": 174,
+      "file": "real_174.jpg",
+      "quality": 2,
+      "desc": "Collage of two photos showing child and white cat sleeping together",
+      "actuallyReal": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 175,
+      "file": "real_175.jpg",
+      "quality": 3,
+      "desc": "Man with glasses taking selfie with large grey dog on subway train",
+      "actuallyReal": true,
+      "explanation": "Metro reklamlari ve harita gibi arka plan detaylari tutarli, dogal bir selfie anı."
+    },
+    {
+      "id": 176,
+      "file": "real_176.jpg",
+      "quality": 3,
+      "desc": "Bulldog peeking out through partially open window of a house",
+      "actuallyReal": true,
+      "explanation": "Kopek yuzundeki asimetrik kirisikliklar ve pencere yansimasi dogal gerceklik isareti."
+    },
+    {
+      "id": 177,
+      "file": "real_177.jpg",
+      "quality": 3,
+      "desc": "Man lying in bed with grey tabby cat cuddled against his chest",
+      "actuallyReal": true,
+      "explanation": "Kedinin tutunma pozisyonu ve adamın dogal yuz ifadesi gercek bir ani yakalıyor."
+    },
+    {
+      "id": 178,
+      "file": "real_178.jpg",
+      "quality": 3,
+      "desc": "Golden retriever sitting on carpet wearing a green chevron pattern necktie",
+      "actuallyReal": true,
+      "explanation": "Kopegin tuyleri ve kravatin gercekci kumaş dokusu AI'nin zor taklit edecegi detaylar."
+    },
+    {
+      "id": 179,
+      "file": "real_179.jpg",
+      "quality": 3,
+      "desc": "Black cat standing on hind legs peeking in window at indoor cat",
+      "actuallyReal": true,
+      "explanation": "Iki kedinin pencere araciligiyla etkilesimi ve arka plan detaylari dogal bir an."
+    },
+    {
+      "id": 180,
+      "file": "real_180.jpg",
+      "quality": 1,
+      "desc": "Blurry close-up photo of brown curtains with light peeking through bottom",
+      "actuallyReal": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 181,
+      "file": "real_181.jpg",
+      "quality": 3,
+      "desc": "Smiling white pit bull dog riding subway in orange and black harness",
+      "actuallyReal": true,
+      "explanation": "Kopegin gercek disi detaylari ve metro arka planindaki posterler tutarli gerceklik gostergesi."
+    },
+    {
+      "id": 182,
+      "file": "real_182.jpg",
+      "quality": 3,
+      "desc": "Tabby cat peeking over train seat behind blonde woman on commuter train",
+      "actuallyReal": true,
+      "explanation": "Kedinin merakli bakisi ve tren icindeki NO SMOKING tabela detayi gercekligi kanitliyor."
+    },
+    {
+      "id": 183,
+      "file": "real_183.jpg",
+      "quality": 2,
+      "desc": "Small fluffy dog sleeping in pet bed wearing a dress in car seat",
+      "actuallyReal": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 184,
+      "file": "real_184.jpg",
+      "quality": 2,
+      "desc": "Brown and black puppies cuddling together on wooden kitchen floor",
+      "actuallyReal": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 185,
+      "file": "real_185.jpg",
+      "quality": 3,
+      "desc": "Three dogs and angry calico cat gathered at doorway looking at camera",
+      "actuallyReal": true,
+      "explanation": "Dort hayvanin farkli ifadeleri ve kaotik kompozisyon AI'nin uretmekte zorlanacagi bir sahne."
+    },
+    {
+      "id": 186,
+      "file": "real_186.jpg",
+      "quality": 3,
+      "desc": "Tortoiseshell cat sitting in green frog-shaped plush pet bed looking up",
+      "actuallyReal": true,
+      "explanation": "Kedinin asimetrik tortoiseshell deseni ve kurbaga yatagin dokusu gercek fotograf isareti."
+    },
+    {
+      "id": 187,
+      "file": "real_187.jpg",
+      "quality": 3,
+      "desc": "Person holding tiny black and white kitten on road near motorcycle boots",
+      "actuallyReal": true,
+      "explanation": "Yavru kedinin kucuk pati detaylari ve asfalt dokusu gercek bir kurtarma anini gosteriyor."
+    },
+    {
+      "id": 188,
+      "file": "real_188.jpg",
+      "quality": 3,
+      "desc": "Blue-eyed ragdoll cat looking through glass door in garden setting",
+      "actuallyReal": true,
+      "explanation": "Cam yuzeyindeki yansima ve kedinin heterokrom benzeri mavi gozleri gercek detaylar."
+    },
+    {
+      "id": 189,
+      "file": "real_189.jpg",
+      "quality": 4,
+      "desc": "Baby calf sitting in car passenger seat among bags and colorful items",
+      "actuallyReal": true,
+      "explanation": "Buzaginin arabada oturmasi absurt ama gercek, canta ve sticker detaylari AI'nin tutarli uretemeyecegi kaos."
+    },
+    {
+      "id": 190,
+      "file": "real_190.jpg",
+      "quality": 3,
+      "desc": "Chicken being sprayed with garden hose creating rainbow in sunny backyard",
+      "actuallyReal": true,
+      "explanation": "Su damlalarinin olusturdugu dogal gokkusagi ve tavugun tepkisi gercek bir an."
+    },
+    {
+      "id": 191,
+      "file": "real_191.jpg",
+      "quality": 2,
+      "desc": "Elephant seal giving birth on rocky beach, low resolution screenshot",
+      "actuallyReal": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 192,
+      "file": "real_192.jpg",
+      "quality": 3,
+      "desc": "Snow leopard caught on trail camera in rocky mountain terrain with clouds",
+      "actuallyReal": true,
+      "explanation": "Kamera tuzagi arayuzu ve tarih damgasi gozukuyor, dogal ortamda nadir yakalanan kar parsı."
+    },
+    {
+      "id": 193,
+      "file": "real_193.jpg",
+      "quality": 2,
+      "desc": "Marina dock view with Honda outboard motor and boats, video screenshot watermark",
+      "actuallyReal": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 194,
+      "file": "real_194.jpg",
+      "quality": 2,
+      "desc": "River with white sandbags along banks surrounded by forest trees",
+      "actuallyReal": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 195,
+      "file": "real_195.jpg",
+      "quality": 5,
+      "desc": "Majestic male lion with wet curly mane resting on grass in savanna",
+      "actuallyReal": true,
+      "explanation": "Aslanin islak ve karisik yelesi, her tel ayri dokulu; fotografcı imzasi ve dogal isik AI ile imkansız detaylar."
+    },
+    {
+      "id": 196,
+      "file": "real_196.jpg",
+      "quality": 4,
+      "desc": "Large polar bear walking on rocky Arctic shoreline near water edge",
+      "actuallyReal": true,
+      "explanation": "Kutup ayisinin kirli kurkü ve kayalik kiyinin dogal asinma detaylari AI'nin tutarli uretemeyecegi gerceklik."
+    },
+    {
+      "id": 197,
+      "file": "real_197.jpg",
+      "quality": 1,
+      "desc": "Extremely blurry close-up of small bug in brick wall hole, very low quality",
+      "actuallyReal": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 198,
+      "file": "real_198.jpg",
+      "quality": 4,
+      "desc": "Aerial view of dramatic rocky mountain plateau from helicopter with rotor visible",
+      "actuallyReal": true,
+      "explanation": "Helikopter pervane cercevesi ve bulutlarin arasindaki kayalik plato gercek havacilik perspektifi sunuyor."
+    },
+    {
+      "id": 199,
+      "file": "real_199.jpg",
+      "quality": 5,
+      "desc": "Iberian lynx mid-leap running towards camera with all paws off ground",
+      "actuallyReal": true,
+      "explanation": "Vasigin havada asili kaldigi an, pati detaylari ve hareket bulanikligi mukemmel; AI bu dinamik pozu tutarli uretemez."
+    },
+    {
+      "id": 200,
+      "file": "real_200.jpg",
+      "quality": 2,
+      "desc": "Distant animal on grass near sidewalk, low quality phone screenshot with watermark",
+      "actuallyReal": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 201,
+      "file": "real_201.jpg",
+      "quality": 2,
+      "desc": "Bear on forest road seen through car windshield, blurry phone screenshot",
+      "actuallyReal": true,
+      "explanation": "REMOVE"
+    },
+    {
+      "id": 202,
+      "file": "real_202.jpg",
+      "quality": 5,
+      "desc": "Sea turtle head emerging from ocean surface with dramatic sunset clouds behind",
+      "actuallyReal": true,
+      "explanation": "Kaplumbaganin islak derisi, goz yansimasi ve dalga dokusundaki isik kirilimlari kusursuz gerceklik detaylari."
+    },
+    {
+      "id": 203,
+      "file": "real_203.jpg",
+      "quality": 5,
+      "desc": "Deer reaching up to eat cherry blossoms with petals falling in Nara Japan",
+      "actuallyReal": true,
+      "explanation": "Geyigin sakura yapraklarini yerken dusen taç yapraklari ve fotografci watermark'i gercek Nara ani."
+    },
+    {
+      "id": 204,
+      "file": "real_204.jpg",
+      "quality": 5,
+      "desc": "Deer herd resting under pink cherry blossom trees in dreamlike Nara park",
+      "actuallyReal": true,
+      "explanation": "Pembe sakura ormaninda geyik surusu masalsi gorunse de Nara Parkı'nın bilinen gercek goruntusu."
+    },
+    {
+      "id": 205,
+      "file": "real_205.jpg",
+      "quality": 3,
+      "desc": "Dung beetle rolling a ball of dung across sandy desert ground",
+      "actuallyReal": true,
+      "explanation": "Bok boceginin kum taneleriyle kaplı topunu yuvarlama anı, makro detaylar gercekligi gosteriyor."
+    },
+    {
+      "id": 206,
+      "file": "real_206.jpg",
+      "quality": 3,
+      "desc": "Tall narrow waterfall in rocky cliff with mossy green vegetation around",
+      "actuallyReal": true,
+      "explanation": "Kayaliktaki dogal erozyon izleri ve suyun ruzgarla dagılma sekli gercek bir selale."
+    },
+    {
+      "id": 207,
+      "file": "real_207.jpg",
+      "quality": 5,
+      "desc": "Milky Way galaxy over mountain silhouette with golden city lights and clouds",
+      "actuallyReal": true,
+      "explanation": "Samanyolu galaksisi, sehir isiklari ve bulut tabakasinin birlestigi uzun pozlama astrofoto, AI bu isik gecislerini tutarli yapamaz."
+    },
+    {
+      "id": 208,
+      "file": "real_208.jpg",
+      "quality": 3,
+      "desc": "Beaver gnawing on chewed tree stump in forest caught on trail cam",
+      "actuallyReal": true,
+      "explanation": "Kunduzun kemirdigi agac govdesindeki dis izleri ve kamera tuzagi gorunumu gercek dogal yasam."
+    },
+    {
+      "id": 209,
+      "file": "real_209.jpg",
+      "quality": 4,
+      "desc": "Hikers running from massive volcanic eruption ash cloud on slope of volcano",
+      "actuallyReal": true,
+      "explanation": "Volkanik patlamanin dev kul bulutu ve kasklarıyla kacan insanlarin panik anı gercek bir felaket karesi."
+    },
+    {
+      "id": 210,
+      "file": "real_210.jpg",
+      "quality": 4,
+      "desc": "Hand holding tiny twig-like caterpillars that perfectly mimic broken branch pieces",
+      "actuallyReal": true,
+      "explanation": "Dal boceklerinin muhtesem kamuflajiyla elde tutulan makro cekimi, her bireyin farkli detayı gercek."
+    },
+    {
+      "id": 211,
+      "file": "real_211.jpg",
+      "quality": 5,
+      "desc": "Japanese Shinto torii gate and shrine in rain with misty forest atmosphere",
+      "actuallyReal": true,
+      "explanation": "Yagmurlu havada Japon tapinaginin islak yuzey yansimalari ve sis detayi kusursuz atmosferik gerceklik."
+    },
+    {
+      "id": 212,
+      "file": "real_212.jpg",
+      "quality": 5,
+      "desc": "Red house on small peninsula perfectly reflected in calm Norwegian fjord waters",
+      "actuallyReal": true,
+      "explanation": "Kirmizi evin sudaki kusursuz yansimasi ve Norveç daglarinin perspektifi drone ile cekilmis gercek manzara."
+    },
+    {
+      "id": 213,
+      "file": "real_213.jpg",
+      "quality": 5,
+      "desc": "Airplane creating vapor trails in foggy sky seen from below, minimalist composition",
+      "actuallyReal": true,
+      "explanation": "Ucagin nem tabakasinda olusturdugu simetrik buhar izleri ve minimalist kompozisyon gercek atmosferik fenomen."
+    },
+    {
+      "id": 214,
+      "file": "real_214.jpg",
+      "quality": 3,
+      "desc": "Outdoor forest wedding ceremony with bride groom and officiant under wooden arch",
+      "actuallyReal": true,
+      "explanation": "Gelinin mor saçı ve rustic kemer altindaki dogal isik gercek bir dugun anini yansıtıyor."
+    },
+    {
+      "id": 215,
+      "file": "real_215.jpg",
+      "quality": 4,
+      "desc": "Building reflection in rain puddle on cobblestone street with perfect mirror effect",
+      "actuallyReal": true,
+      "explanation": "Arnavut kaldirimi dokusundaki su birikintisinin kusursuz bina yansimasi gercek sokak fotografciligi."
+    },
+    {
+      "id": 216,
+      "file": "real_216.jpg",
+      "quality": 4,
+      "desc": "Wet raven perched on twisted dead branch against moody grey sky",
+      "actuallyReal": true,
+      "explanation": "Kuzgunun islak tuylerindeki mavi yansimalar ve kurumus dalın organik kivrimi AI'nin zor urettigi detaylar."
+    },
+    {
+      "id": 217,
+      "file": "real_217.jpg",
+      "quality": 5,
+      "desc": "SpaceX rocket launch long exposure showing light arc trail over dark water",
+      "actuallyReal": true,
+      "explanation": "Roket firlatmasinin uzun pozlama isik izi, su yansimasi ve fotografci watermark'ı gercek astro fotograf."
+    },
+    {
+      "id": 218,
+      "file": "real_218.jpg",
+      "quality": 5,
+      "desc": "Aerial drone view of snow-covered Norwegian island village surrounded by turquoise sea",
+      "actuallyReal": true,
+      "explanation": "Karla kapli Norveç adasinin drone goruntusu, her evin farkli acisi ve deniz rengi gercek mimari detay."
+    },
+    {
+      "id": 219,
+      "file": "real_219.jpg",
+      "quality": 5,
+      "desc": "Street photography of people smoking at night under parking sign with bokeh lights",
+      "actuallyReal": true,
+      "explanation": "Gece sokak fotografinda sigara dumani, bokeh isiklar ve farkli kiyafet detaylari dogal kaotik gerceklik."
+    },
+    {
+      "id": 220,
+      "file": "real_220.jpg",
+      "quality": 5,
+      "desc": "Silhouette of person walking under weeping willow with sun rays backlight effect",
+      "actuallyReal": true,
+      "explanation": "Sogut agacinin yapraklarindan suzen gunes isiklarinin dogal saçılma deseni AI ile olusturulamaz."
+    },
+    {
+      "id": 221,
+      "file": "real_221.jpg",
+      "quality": 5,
+      "desc": "Snowy mountain road with white center line leading to vanishing point between pine trees",
+      "actuallyReal": true,
+      "explanation": "Karli dag yolunun perspektif cizgisi ve camlardaki kar dokusunun tutarliligi profesyonel manzara fotografı."
+    },
+    {
+      "id": 222,
+      "file": "real_222.jpg",
+      "quality": 5,
+      "desc": "Misty forest with sun rays piercing through tall trees and ferns below",
+      "actuallyReal": true,
+      "explanation": "Sisli ormanda gunes isiklarinin agac dallarindan suzulmesi ve yosun dokusu AI'nin zor taklit ettigi atmosfer."
+    },
+    {
+      "id": 223,
+      "file": "real_223.jpg",
+      "quality": 5,
+      "desc": "Bald eagle perched on driftwood post by misty Alaskan fjord with foggy mountains",
+      "actuallyReal": true,
+      "explanation": "Kel kartalin tuyleri, sisli Alaska fiyordu ve yipranmis ahsap direk dogal vahsi yasam fotografı."
+    },
+    {
+      "id": 224,
+      "file": "real_224.jpg",
+      "quality": 5,
+      "desc": "Black and white street photo of woman in flowing coat walking past geometric wall",
+      "actuallyReal": true,
+      "explanation": "Hareket halindeki paltonun dogal akisi ve geometrik duvar deseninin kontrastı profesyonel sokak fotografı."
+    },
+    {
+      "id": 225,
+      "file": "real_225.jpg",
+      "quality": 4,
+      "desc": "Massive flock of birds silhouetted against blue sky with airplane in background",
+      "actuallyReal": true,
+      "explanation": "Yuzlerce kusun kaotik ucus formasyonu ve arkadaki ucak silueti AI'nin tutarli uretemeyecegi detay."
+    },
+    {
+      "id": 226,
+      "file": "real_226.jpg",
+      "quality": 5,
+      "desc": "View from inside sea cave looking out at turquoise water and rocky cliff",
+      "actuallyReal": true,
+      "explanation": "Deniz magarasindaki su yansimalari ve kaya dokusundaki isik oyunlari gercek dogal olusumu gosteriyor."
+    },
+    {
+      "id": 227,
+      "file": "real_227.jpg",
+      "quality": 3,
+      "desc": "Green grassy footpath leading through open field with distant horizon and clouds",
+      "actuallyReal": true,
+      "explanation": "Basit ama dogal tarla manzarasi, cit ve patikanin organik düzensizligi gerceklik isareti."
+    },
+    {
+      "id": 228,
+      "file": "real_228.jpg",
+      "quality": 5,
+      "desc": "Person walking past red phone booth on foggy London street at night with warm lights",
+      "actuallyReal": true,
+      "explanation": "Sisli gece sokagin da telefon kulubesi, sokak lambasi yansimalari ve islak asfalt muhtesem atmosfer."
+    },
+    {
+      "id": 229,
+      "file": "real_229.jpg",
+      "quality": 5,
+      "desc": "Aerial drone view of winding mountain road through autumn colored forest at sunset",
+      "actuallyReal": true,
+      "explanation": "Sonbahar renklerinin kıvrımlı yoldaki gecisleri ve drone perspektifi dogal renk paleti gercekligi."
+    },
+    {
+      "id": 230,
+      "file": "real_230.jpg",
+      "quality": 5,
+      "desc": "White chalk cliffs of Seven Sisters coastline with green grass tops and beach",
+      "actuallyReal": true,
+      "explanation": "Beyaz tebeslr kayaliklarinin erozyon detaylari ve yesil cim siniri AI'nin tutarli olusturamayacagi jeolojik gerceklik."
+    },
+    {
+      "id": 231,
+      "file": "real_231.jpg",
+      "quality": 5,
+      "desc": "Repeating golden arch viaduct perspective with road leading into distance at golden hour",
+      "actuallyReal": true,
+      "explanation": "Viyaduk kemerlerinin tekrar eden perspektifi ve altin saat isigindaki golge oyunu mimari fotograf saheser."
+    },
+    {
+      "id": 232,
+      "file": "real_232.jpg",
+      "quality": 5,
+      "desc": "Person with water buffalo crossing ancient stone arch bridge reflected in river below",
+      "actuallyReal": true,
+      "explanation": "Tas koprunun sudaki daire yansimasi ve mandayla gecen ciftci zamansiz Cin kirsal fotografı."
+    },
+    {
+      "id": 233,
+      "file": "real_233.jpg",
+      "quality": 5,
+      "desc": "Japanese street at night in heavy snow with neon signs and cyberpunk atmosphere",
+      "actuallyReal": true,
+      "explanation": "Kar tanelerinin neon isiklardaki renk yansimalari ve Japonce tabelalar gercek Tokyo kis gecesi."
+    },
+    {
+      "id": 234,
+      "file": "real_234.jpg",
+      "quality": 5,
+      "desc": "Lone tree silhouette with sun directly behind creating golden mist rays at dawn",
+      "actuallyReal": true,
+      "explanation": "Tek agacin arkasindaki gunes isiklarinin sis icinde dagılma deseni dogal atmosferik olay fotografı."
+    },
+    {
+      "id": 235,
+      "file": "real_235.jpg",
+      "quality": 5,
+      "desc": "Vintage Lexus car with headlights on in foggy casino parking lot neon signs",
+      "actuallyReal": true,
+      "explanation": "Sisli gecede casino neon tabela yansimalari ve eski arabanin far isigi sinematik gercek fotograf."
+    },
+    {
+      "id": 236,
+      "file": "real_236.jpg",
+      "quality": 4,
+      "desc": "Highland cow with long ginger hair peeking through green ferns on Scottish hillside",
+      "actuallyReal": true,
+      "explanation": "Highland ineginin uzun tuyleri ve egrelti otlari arasindaki dogal pozu İskocya kırsalının gercek goruntusu."
+    },
+    {
+      "id": 237,
+      "file": "real_237.jpg",
+      "quality": 5,
+      "desc": "Edinburgh Castle viewed through cobblestone street at golden hour with warm light",
+      "actuallyReal": true,
+      "explanation": "Edinburgh Kalesi'nin altin isikta arnavut kaldirimi sokaktan gorunumu, bina detaylari tutarli ve gercek."
+    },
+    {
+      "id": 238,
+      "file": "real_238.jpg",
+      "quality": 5,
+      "desc": "Symmetrical blue foggy tramway tracks with street lamp creating ethereal atmosphere at night",
+      "actuallyReal": true,
+      "explanation": "Mavi sisli gecede tramvay raylarinin simetrik perspektifi ve sokak lambasi isigi surreal ama gercek fotograf."
+    },
+    {
+      "id": 239,
+      "file": "real_239.jpg",
+      "quality": 5,
+      "desc": "Misty river gorge with light filtering through dense tree canopy creating ethereal scene",
+      "actuallyReal": true,
+      "explanation": "Kanyon icindeki nehir ve yaprak arasından suzen isigin dogal saçilma deseni gercek orman atmosferi."
+    },
+    {
+      "id": 240,
+      "file": "real_240.jpg",
+      "quality": 5,
+      "desc": "Portrait of elderly man with grey beard flat cap and colorful striped sweater",
+      "actuallyReal": true,
+      "explanation": "Yasli adamın yuz kirisikliklari, gozluk yansimasi ve kazak dokusundaki detaylar kusursuz portre fotografı."
+    },
+    {
+      "id": 241,
+      "file": "real_241.jpg",
+      "quality": 5,
+      "desc": "Dead tree silhouette against vibrant pink and green northern lights aurora sky",
+      "actuallyReal": true,
+      "explanation": "Kuzey isiklarinin pembe-yesil gecisleri ve kuru agac silueti gercek aurora fotografisi."
+    },
+    {
+      "id": 242,
+      "file": "real_242.jpg",
+      "quality": 5,
+      "desc": "Moody Scottish mountain with small lake below shrouded in dramatic clouds and mist",
+      "actuallyReal": true,
+      "explanation": "Sisli İskoç daginin yamacindaki kucuk golun dogal isik yansimasi ve bulut dokusu gercek manzara."
+    },
+    {
+      "id": 243,
+      "file": "real_243.jpg",
+      "quality": 4,
+      "desc": "Manhattan Bridge framing Empire State Building through its arch from DUMBO Brooklyn",
+      "actuallyReal": true,
+      "explanation": "Manhattan Koprusu celik yapisinin Empire State'i cercevelemesi ikonik gercek New York perspektifi."
+    },
+    {
+      "id": 244,
+      "file": "real_244.jpg",
+      "quality": 5,
+      "desc": "Lone tree reflected in lake under brilliant Milky Way galaxy in New Zealand",
+      "actuallyReal": true,
+      "explanation": "Wanaka agacinin Samanyolu altindaki gol yansimasi, yildiz deseni ve isik kirliligi gercek astrofoto."
+    },
+    {
+      "id": 245,
+      "file": "real_245.jpg",
+      "quality": 5,
+      "desc": "Dramatic portrait of red-haired woman with blue eyes lit from above in darkness",
+      "actuallyReal": true,
+      "explanation": "Kizil saclarin isiktaki farkli tonlari, cilt dokusundaki ciller ve goz parlakligı gercek portre."
+    },
+    {
+      "id": 246,
+      "file": "real_246.jpg",
+      "quality": 5,
+      "desc": "Gothic architecture with statues framing distant church tower on cobblestone Dresden street",
+      "actuallyReal": true,
+      "explanation": "Barok heykellerin golge detaylari ve uzaktaki kilise kulesinin perspektifi gercek Dresden mimari fotografı."
+    },
+    {
+      "id": 247,
+      "file": "real_247.jpg",
+      "quality": 5,
+      "desc": "Hong Kong cityscape at night with neon-lit skyscrapers in purple haze from above",
+      "actuallyReal": true,
+      "explanation": "Hong Kong'un gece gorunumundeki binlerce pencere isigi ve neon renk gecisleri gercek sehir manzarasi."
+    },
+    {
+      "id": 248,
+      "file": "real_248.jpg",
+      "quality": 5,
+      "desc": "Frozen winter creek with snow-covered trees and morning mist rising from water",
+      "actuallyReal": true,
+      "explanation": "Donmus derenin buharinin soguk havada yukselisi ve kar dokusundaki detaylar gercek kis fotografı."
+    },
+    {
+      "id": 249,
+      "file": "real_249.jpg",
+      "quality": 5,
+      "desc": "White torii gates receding in perspective with pink cherry blossom trees overhead",
+      "actuallyReal": true,
+      "explanation": "Beyaz torii kapilarinin perspektif sıralaması ve sakura yapraklarinin dogal dagilimi gercek Japon tapinagi."
+    },
+    {
+      "id": 250,
+      "file": "real_250.jpg",
+      "quality": 5,
+      "desc": "Close-up portrait of young woman with dark hair green eyes and cross necklace",
+      "actuallyReal": true,
+      "explanation": "Film grain dokusu, dogal bokeh ve saclardaki ruzgar etkisi analog kamera ile cekilmis gercek portre."
+    }
+  ]
+}
