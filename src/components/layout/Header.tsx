@@ -20,19 +20,35 @@ export default function Header({ onHome, onStats, onLeaderboard, onAchievements 
   return (
     <header className="site-header">
       <div className="container-wide flex items-center justify-between h-14 sm:h-16">
-        <button onClick={onHome} className="flex items-center group">
-          <span
-            className="font-heading font-bold text-base sm:text-lg transition-colors"
+        <div className="flex items-center gap-2.5">
+          <button onClick={onHome} className="flex items-center group">
+            <span
+              className="font-heading font-bold text-base sm:text-lg transition-colors"
+              style={{
+                background: "linear-gradient(135deg, var(--accent-teal), var(--accent-purple))",
+                WebkitBackgroundClip: "text",
+                WebkitTextFillColor: "transparent",
+                backgroundClip: "text",
+              }}
+            >
+              AI mi Gerçek mi?
+            </span>
+          </button>
+          <a
+            href="https://www.instagram.com/avarit.ai"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] sm:text-xs transition-opacity hover:opacity-80"
             style={{
-              background: "linear-gradient(135deg, var(--accent-teal), var(--accent-purple))",
-              WebkitBackgroundClip: "text",
-              WebkitTextFillColor: "transparent",
-              backgroundClip: "text",
+              background: "rgba(164, 123, 250, 0.1)",
+              border: "1px solid rgba(164, 123, 250, 0.2)",
+              color: "var(--accent-purple)",
             }}
           >
-            AI mi Gerçek mi?
-          </span>
-        </button>
+            <span>powered by</span>
+            <span className="font-bold">avarit.ai</span>
+          </a>
+        </div>
 
         <div className="flex items-center gap-2">
           <AnimatePresence>
