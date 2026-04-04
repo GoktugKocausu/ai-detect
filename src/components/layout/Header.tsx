@@ -20,19 +20,15 @@ export default function Header({ onHome, onStats, onLeaderboard, onAchievements 
   return (
     <header className="site-header">
       <div className="container-wide flex items-center justify-between h-14 sm:h-16">
-        <button onClick={onHome} className="flex items-center gap-2.5 group">
-          <div
-            className="w-8 h-8 rounded-lg flex items-center justify-center text-xs font-black"
+        <button onClick={onHome} className="flex items-center group">
+          <span
+            className="font-heading font-bold text-base sm:text-lg transition-colors"
             style={{
               background: "linear-gradient(135deg, var(--accent-teal), var(--accent-purple))",
-              color: "#000",
+              WebkitBackgroundClip: "text",
+              WebkitTextFillColor: "transparent",
+              backgroundClip: "text",
             }}
-          >
-            AI
-          </div>
-          <span
-            className="font-heading font-bold text-sm sm:text-base hidden sm:block transition-colors"
-            style={{ color: "var(--text-primary)" }}
           >
             AI mi Gerçek mi?
           </span>
