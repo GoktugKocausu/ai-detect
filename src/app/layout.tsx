@@ -48,6 +48,9 @@ export const metadata: Metadata = {
   creator: "aimigercekmi.com",
   publisher: "aimigercekmi.com",
   manifest: "/manifest.json",
+  verification: {
+    google: "weITaF6lEjUaWLFzl7pjQdkQqjQbuSCuDR7BpMS8n_k",
+  },
   alternates: {
     canonical: "https://aimigercekmi.com",
   },
